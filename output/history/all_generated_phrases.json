@@ -25447,7 +25447,399 @@
       "transliteration": "SJEKK ENERGIEN, ikke bare KLOKKA.",
       "category": "Balance",
       "generated_at": "2026-11-27T21:20:02.059546"
+    },
+    {
+      "english": "I do it imperfectly, on purpose.",
+      "norwegian": "Jeg gjør det ufullkommen, med vilje.",
+      "transliteration": "Jeg gjør det ufULLkomment, med VILje.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Motivation can wait, I move.",
+      "norwegian": "Motivasjon kan vente, jeg beveger meg.",
+      "transliteration": "moTIVasjon kan VENte, jeg beVEger meg.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "One deep breath, then begin.",
+      "norwegian": "Ett dypt pust, så starter jeg.",
+      "transliteration": "Et DYPT pust, så STARter jeg.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I’m allowed to be human.",
+      "norwegian": "Jeg har lov til å være menneskelig.",
+      "transliteration": "jeg HAR lov til å VÆre MENneskelig.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I break it down, then start.",
+      "norwegian": "Jeg deler det opp, så starter jeg.",
+      "transliteration": "jeg DELer det opp, så STARter jeg.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I choose kindness to my brain.",
+      "norwegian": "Jeg velger snillhet for hjernen min.",
+      "transliteration": "jeg VELger SNILlhet for HJernen min.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Small discomfort, big growth.",
+      "norwegian": "Litt ubehag, stor vekst.",
+      "transliteration": "litt uBEHag, STOR vekst.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I want to love you better, today.",
+      "norwegian": "Jeg vil elske deg bedre i dag.",
+      "transliteration": "jeg vil ELSKE deg BE-dre i DAG",
+      "category": "Love",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "You make my world feel kinder.",
+      "norwegian": "Du gjør verden min litt snillere.",
+      "transliteration": "du GJØR ver-den MIN litt SNIL-lere",
+      "category": "Love",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Hold on, I’m right here with you.",
+      "norwegian": "Hold ut, jeg er her med deg.",
+      "transliteration": "hold UT, jeg er HER med DEG",
+      "category": "Love",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Tell me, what feels hardest right now?",
+      "norwegian": "Si meg, hva som kjennes vanskeligst nå.",
+      "transliteration": "SI meg, hva som KJEN-NES VAN-ske-ligst nå",
+      "category": "Love",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I’m listening, even when it’s messy.",
+      "norwegian": "Jeg lytter, selv når alt er rotete.",
+      "transliteration": "jeg LYT-ter, SELV når ALT er RO-te-te",
+      "category": "Love",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Let me take the weight off you.",
+      "norwegian": "La meg ta noe av vekten fra deg.",
+      "transliteration": "la meg TA NOE av VEKTEN fra DEG",
+      "category": "Love",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Your comfort matters to me so much.",
+      "norwegian": "Trøsten din betyr veldig mye for meg.",
+      "transliteration": "TRØ-sten DIN be-TYR VEL-dig mye for MEG",
+      "category": "Love",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I feel tense, but I’m here.",
+      "norwegian": "Jeg føler meg anspent, men jeg er her.",
+      "transliteration": "Jeg FØLER meg ANSPENT, men JEG er HER.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I’m overwhelmed, and that’s okay.",
+      "norwegian": "Jeg er overveldet, og det er helt greit.",
+      "transliteration": "Jeg er OVERVELDET, og det er HELT GREIT.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Right now, I feel vulnerable.",
+      "norwegian": "Akkurat nå føler jeg meg sårbar.",
+      "transliteration": "AKKURAT nå FØLER jeg meg SÅRBAR.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I’m missing someone, quietly.",
+      "norwegian": "Jeg savner noen, stille.",
+      "transliteration": "Jeg SAVNER noen, STILLE.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "My mind is racing, gently.",
+      "norwegian": "Tankene mine går i ring, forsiktig.",
+      "transliteration": "TAKENE mine GÅR i RING, FORSIKTIG.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I can feel anger cooling down.",
+      "norwegian": "Jeg kjenner at vreden roer seg.",
+      "transliteration": "Jeg KJENNER at VREDEN roer SEG.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I feel proud of myself today.",
+      "norwegian": "Jeg er stolt av meg selv i dag.",
+      "transliteration": "Jeg er STOLT av meg SELV i DAG.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Hi, it s Anna, calling.",
+      "norwegian": "Hei, det er Anna, jeg ringer.",
+      "transliteration": "Hai, det er ANNA, jeg RINGER.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Can we talk tomorrow morning?",
+      "norwegian": "Kan vi snakke i morgen tidlig?",
+      "transliteration": "Kan vi SNAKKE I MORGEN tidlig?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I can call after lunch.",
+      "norwegian": "Jeg kan ringe etter lunsj.",
+      "transliteration": "Jeg kan RINGE etTER LUNSJ.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "What is your voicemail message?",
+      "norwegian": "Hva sier telefonsvareren din?",
+      "transliteration": "Hva SIER TELEFONSBÅReren din?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Please leave me a message.",
+      "norwegian": "Legg gjerne igjen en melding til meg.",
+      "transliteration": "Legg GJERNE igjen en MELDing til meg.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I missed you, should I call?",
+      "norwegian": "Jeg savnet deg, kan jeg ringe tilbake?",
+      "transliteration": "Jeg SA vnet deg, kan jeg RINGE tilbake?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I m at the door, one sec.",
+      "norwegian": "Jeg står ved døra, ett øyeblikk.",
+      "transliteration": "Jeg STÅR ved DØRA, ett ØYEBLIKK.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I forgive you, for my own peace.",
+      "norwegian": "Jeg tilgir deg, for min egen fred.",
+      "transliteration": "Jeg tilgir dEG, for min Egen fred.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I’m letting the past stay past.",
+      "norwegian": "Jeg lar fortiden bli i fortiden.",
+      "transliteration": "Jeg lar forTi den bli i forTi den.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "You can be at ease with me.",
+      "norwegian": "Du kan senke skuldrene med meg.",
+      "transliteration": "Du kan sENke skuldrEne med meg.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I’m done carrying this anger.",
+      "norwegian": "Jeg er ferdig med å bære denne vreden.",
+      "transliteration": "Jeg er FERdig med å bÆre denne vReden.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Let’s try kindness, starting now.",
+      "norwegian": "La oss prøve vennlighet, fra nå av.",
+      "transliteration": "La oss PRøve vennLIGHet, fra nÅ av.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I’m choosing mercy, not cold justice.",
+      "norwegian": "Jeg velger barmhjertighet, ikke kald rettferdighet.",
+      "transliteration": "Jeg vELger barMhjertiGHET, ikke KALd rettFerdighet.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I won’t bring it up again.",
+      "norwegian": "Jeg tar ikke dette opp igjen.",
+      "transliteration": "Jeg tar IKke detTE opp IGjen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Which family rituals do you keep?",
+      "norwegian": "Hvilke familie-ritualer holder dere fast ved?",
+      "transliteration": "HVIL-ke FAM-ile RI-tu-a-ler HOL-der de fast VE-d",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Tell me about your local folk tales.",
+      "norwegian": "Fortell meg om lokale folkeeventyr eller sagn.",
+      "transliteration": "FØrtell meg OM LOK-a-le FOL-keEV-en-tyr el-ler SAGN",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Do you say grace before meals?",
+      "norwegian": "Sier dere takk for maten før dere spiser?",
+      "transliteration": "SI-er de TAkk for MA-ten FØR de SPI-ser",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "How do people celebrate name days?",
+      "norwegian": "Hvordan feirer dere navnedager?",
+      "transliteration": "HWO-dan FEi rer de NAV-neda-ger",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Is there a tradition for New Year’s Eve?",
+      "norwegian": "Har dere en tradisjon på nyttårsaften?",
+      "transliteration": "HAR de EN TRADISJON på N Y TÅR aften",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "What do you do on Lucia mornings?",
+      "norwegian": "Hva pleier dere å gjøre på luciadagen?",
+      "transliteration": "HV_a PLER de Å GJØ-re på LU-si-a-dAG-en",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Do neighbors share cake around the holidays?",
+      "norwegian": "Deler naboer kake når høytidene kommer?",
+      "transliteration": "DE-ler NA-bo-er KA-ke når HØy-ti-da-ne kom-mer",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Where can I get office keys?",
+      "norwegian": "Hvor kan jeg hente kontornøkler?",
+      "transliteration": "VOR kan je HEN-te KON-tor-NY-kler?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I need to update my profile.",
+      "norwegian": "Jeg må oppdatere profilen min.",
+      "transliteration": "jei MÅ OU-pda-t e re PRO-fi-len min",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Can you show me the HR portal?",
+      "norwegian": "Kan du vise meg HR-portalen?",
+      "transliteration": "kan du VI-se meg ER-HU POR-ta-len?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "My headset mic is not working.",
+      "norwegian": "Hodesettet mitt har ikke mikrofonlyd.",
+      "transliteration": "HO-de-sett-et MITT har ik-ke MI-kro-fon-LYD",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Is there a charger I can borrow?",
+      "norwegian": "Finnes det en lader jeg kan låne?",
+      "transliteration": "FIN-nes det en LA-der jei kan LÅ-ne?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I can’t find the shared drive.",
+      "norwegian": "Jeg finner ikke den delte stasjonen.",
+      "transliteration": "jei FIN-ner ik-ke den DEL-te STAsjo-nen",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "Can you add me to the calendar?",
+      "norwegian": "Kan du legge meg til i kalenderen?",
+      "transliteration": "kan du LEG-ge meg TIL i KAL-en-de-ren?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I can do this without proof.",
+      "norwegian": "Jeg kan klare dette uten bevis.",
+      "transliteration": "JEG kan KLARe dette uten BEVIS.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I trust myself to figure it out.",
+      "norwegian": "Jeg stoler på at jeg finner ut av det.",
+      "transliteration": "JEG STOler på at jeg FINner UT av det.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I walk in like I belong.",
+      "norwegian": "Jeg går inn som om jeg hører hjemme.",
+      "transliteration": "JEG GÅR inn som OM jeg HØRer HJEMme.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I’ll take the lead, gently.",
+      "norwegian": "Jeg kan ta initiativet, rolig.",
+      "transliteration": "JEG kan TA INItiativet, ROlig.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "My effort counts, even today.",
+      "norwegian": "Innsatsen min teller, selv i dag.",
+      "transliteration": "INNsat sen min TELLer, SELV i DAG.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I can pause before I answer.",
+      "norwegian": "Jeg kan ta en kort pause før jeg svarer.",
+      "transliteration": "JEG kan TA en KORT PAUSE før jeg SVARer.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T20:05:01.282841"
+    },
+    {
+      "english": "I speak clearly, slowly, on purpose.",
+      "norwegian": "Jeg snakker tydelig, sakte, med vilje.",
+      "transliteration": "JEG SNAKker TYdeLig, SAKte, med VILje.",
+      "category": "Confidence",
+      "generated_at": "2026-11-28T20:05:01.282841"
     }
   ],
-  "last_updated": "2026-11-27T21:20:02.059546"
+  "last_updated": "2026-11-28T20:05:01.282841"
 }
