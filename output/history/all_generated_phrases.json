@@ -26231,7 +26231,399 @@
       "transliteration": "Takk for den ROLIGE sJEKKen innOM.",
       "category": "Gratitude",
       "generated_at": "2026-11-29T20:33:48.316586"
+    },
+    {
+      "english": "Thanks for showing up for me.",
+      "norwegian": "Takk for at du dukket opp for meg.",
+      "transliteration": "TAKK for at DU dukket opp for MEG",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "We should do something fun this week.",
+      "norwegian": "Vi burde finne på noe gøy i denne uka.",
+      "transliteration": "VI BURDE finne PÅ noe GØY i DENNE uka",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I feel lucky to call you my friend.",
+      "norwegian": "Jeg føler meg heldig som har deg som venn.",
+      "transliteration": "JEG FØLER meg HELDIG som HAR deg som VENN",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "You make even boring plans feel okay.",
+      "norwegian": "Du får til og med kjedelige planer til å føles greie.",
+      "transliteration": "DU får TIL og med KJEDElige PLAner til å FØLES GRIe",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Let’s talk, even when it’s messy.",
+      "norwegian": "La oss snakke, selv når det er litt rotete.",
+      "transliteration": "la OSS SNAKKE, SELV når det er LITT ROTEte",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I trust you with my real story.",
+      "norwegian": "Jeg tør å dele historien min med deg.",
+      "transliteration": "JEG TØR å DELE HIS-torien MIN med DEG",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Your support shows up in small ways.",
+      "norwegian": "Støtten din merkes i de små tingene.",
+      "transliteration": "STØt-ten DIN MERkes i de SMÅ TINgene",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Let’s choose a time that fits.",
+      "norwegian": "La oss velge et tidspunkt som passer.",
+      "transliteration": "La oss velGE et TIDSpunkt som PASser.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "What’s your next best step today?",
+      "norwegian": "Hva er neste beste steg i dag for deg?",
+      "transliteration": "Hva er NESte BESte STEG i DAG for DEG?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I can do a quick check-in first.",
+      "norwegian": "Jeg kan ta en rask sjekk først.",
+      "transliteration": "JEG kan ta en RASK SJEKK først.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Shall we plan it for later?",
+      "norwegian": "Skal vi planlegge det til senere?",
+      "transliteration": "SKAL vi PLANlegge det til SENere?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Let’s make the plan, then breathe.",
+      "norwegian": "La oss legge planen, så puster vi.",
+      "transliteration": "La oss LEGge PLAnen, så PUSter vi.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Should we keep it spontaneous today?",
+      "norwegian": "Skal vi holde det litt spontant i dag?",
+      "transliteration": "Skal vi HOLde det lit SPONtant i dag?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I prefer simple wording for the plan.",
+      "norwegian": "Jeg liker enkel formulering i planen.",
+      "transliteration": "JEG LIKer enKEL forMULering i PLAnen.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I take the stairs to save time.",
+      "norwegian": "Jeg tar trappene for å spare tid.",
+      "transliteration": "JEG tar TRAP-pe-ne for å SPA-re tid.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I drink water before any coffee.",
+      "norwegian": "Jeg drikker vann før jeg tar kaffe.",
+      "transliteration": "JEG DRIK-ker vann FØR jeg TAR KAF-fe.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I eat fruit as a quick snack.",
+      "norwegian": "Jeg spiser frukt som en rask snack.",
+      "transliteration": "JEG SPI-ser frukt SOM en rask snack.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I keep my desk tidy at lunch.",
+      "norwegian": "Jeg holder pulten ryddig i lunsjen.",
+      "transliteration": "JEG HOL-der PULT-en RYD-dig i LUNSjen.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I grab a tea instead of soda.",
+      "norwegian": "Jeg tar te i stedet for brus.",
+      "transliteration": "JEG tar te I ste-det for brus.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "After meetings, I jot down notes.",
+      "norwegian": "Etter møtene skriver jeg ned notater.",
+      "transliteration": "E-tter MØ-te-ne SKRI-ver jeg NED no-ta-ter.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I take a midday stretch break.",
+      "norwegian": "Jeg tar en liten strekkepause midt på dagen.",
+      "transliteration": "JEG tar en LIT-en STREK-ke-paUSE midt på DAG-en.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "How do I get a card top-up?",
+      "norwegian": "Hvordan fyller jeg på billettkortet?",
+      "transliteration": "HVOdan FYLler jeg på BILletkortet",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Is there a monthly pass option?",
+      "norwegian": "Finnes det et månedskort?",
+      "transliteration": "FINnes det et MÅ NEDskort",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Where do I catch the airport bus?",
+      "norwegian": "Hvor stopper flybussen?",
+      "transliteration": "VOR stopper FLY bussen",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Which platform is for line 2?",
+      "norwegian": "Hvilken plattform går sporvei linje to?",
+      "transliteration": "HVILken PLAtform GÅR spor VEI LINje TO",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Is this route wheelchair accessible?",
+      "norwegian": "Er denne ruten tilgjengelig for rullestol?",
+      "transliteration": "ER DENne RUTen tilGJENgelig for RULleSTOL",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Does it have bike space on board?",
+      "norwegian": "Er det plass til sykkel på bussen?",
+      "transliteration": "ER det PLASS til SYkkel på BUSsen",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "When does the service usually start?",
+      "norwegian": "Når starter kollektivtransporten vanligvis?",
+      "transliteration": "NÅr STARter kollek tiv trans PORten VANligvis",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I’ll do it, even if I doubt myself.",
+      "norwegian": "Jeg gjør det, selv om jeg tviler på meg selv.",
+      "transliteration": "JeG GJØR det, SELV OM jeG tvIler på meG SELV.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Send me, I’ll face it head-on.",
+      "norwegian": "Send meg, jeg møter det rett i blikket.",
+      "transliteration": "SEnd meG, jeG MØter det REnn i BLIkket.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I’ll speak first, then I’ll breathe.",
+      "norwegian": "Jeg sier det først, så puster jeg rolig.",
+      "transliteration": "JeG sier det fØrst, så PUster jeG ROlig.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I can handle the awkward part too.",
+      "norwegian": "Jeg tåler også den klønete delen.",
+      "transliteration": "JeG tÅler Også den klØnete DELen.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I’m choosing action over worry today.",
+      "norwegian": "Jeg velger handling framfor bekymring i dag.",
+      "transliteration": "JeG VELger HANDling frAmfor beKYmrInG i DAG.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I’ll ask, then accept the answer.",
+      "norwegian": "Jeg spør, og så godtar jeg svaret.",
+      "transliteration": "JeG spØr, og så GODtar jeG SVArEt.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I’ll try again, no drama, just effort.",
+      "norwegian": "Jeg prøver igjen, uten drama, bare innsats.",
+      "transliteration": "JeG prØver EGn, uten DRAmA, BArE INnsats.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "What sizes do you have?",
+      "norwegian": "Hvilke størrelser har dere?",
+      "transliteration": "Hvilke STØRrelser har DERE?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Can I see a price list?",
+      "norwegian": "Kan jeg få se en prisliste?",
+      "transliteration": "Kan jeg få SE en PRISliste?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Is this the final price?",
+      "norwegian": "Er dette sluttprisen?",
+      "transliteration": "ER dette SLUTTprisen?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Do you have any bundles deals?",
+      "norwegian": "Har dere pakkepriser eller kampanjer?",
+      "transliteration": "Har DERE PAKkepriser el ler kampanjer?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Do you offer free returns?",
+      "norwegian": "Har dere gratis retur?",
+      "transliteration": "Har de RØr GRAtis reTUR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "How long is the return period?",
+      "norwegian": "Hvor lenge varer returfristen?",
+      "transliteration": "Hvor LENge VARer reTURfristen?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Can you hold it for me?",
+      "norwegian": "Kan dere legge den til side for meg?",
+      "transliteration": "Kan DERE LEGge den til SIDE for MEG?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I knit a scarf while watching TV",
+      "norwegian": "Jeg strikker en skjerf mens jeg ser på TV.",
+      "transliteration": "Jeg STRIKKER en SKJERF mens jeg ser på TV.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I play badminton after work with friends",
+      "norwegian": "Jeg spiller badminton etter jobb med venner.",
+      "transliteration": "Jeg SPELLER BADminton ETter jobb med VENner.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I try bouldering at the indoor gym",
+      "norwegian": "Jeg tester bouldering på et innendørs treningssenter.",
+      "transliteration": "Jeg TESTer bouldERing på et INnendørs treningsSENter.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I brew coffee, then write a few lines",
+      "norwegian": "Jeg lager kaffe, og så skriver jeg noen linjer.",
+      "transliteration": "Jeg LAger Kaf fe, og SÅ SKRIVER jeg NOen LINjer.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I dance in my living room, loudly",
+      "norwegian": "Jeg danser i stua mi, høyt.",
+      "transliteration": "Jeg DANser i STU a mi, HØYT.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I go to the library and browse",
+      "norwegian": "Jeg går på biblioteket og bare blar.",
+      "transliteration": "Jeg GÅR på BIBlioteket og BARe BLAR.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I collect postcards from trips I love",
+      "norwegian": "Jeg samler postkort fra turene jeg liker.",
+      "transliteration": "Jeg SAMler POSTkort fra TU rene jeg LI ker.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Nice to meet you, thanks for stopping.",
+      "norwegian": "Hyggelig å møte deg, takk for at du stakk innom.",
+      "transliteration": "HyGGelig å MEETe deg, takk for at du stakk INNom.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Are you enjoying the event so far?",
+      "norwegian": "Har du det fint på arrangementet så langt?",
+      "transliteration": "Har du det FINt på arRANgjeMenG så LANGt?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I’m happy we ran into each other.",
+      "norwegian": "Jeg er glad vi støtte på hverandre.",
+      "transliteration": "JeG er glad vi STØTTe på HVERandre.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Thanks, your help means a lot.",
+      "norwegian": "Takk, hjelpen din betyr mye for meg.",
+      "transliteration": "Takk, Hjelpen DIN beTYR mye for meg.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "Do you come here often?",
+      "norwegian": "Kommer du hit ofte?",
+      "transliteration": "KOMmer du HIT OFte?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "What brought you out today?",
+      "norwegian": "Hva fikk deg til å dra hit i dag?",
+      "transliteration": "Hva FIKK deg til å dra HIT i DAG?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T02:06:59.920305"
+    },
+    {
+      "english": "I love your energy, it’s contagious.",
+      "norwegian": "Jeg liker energien din, den smitter.",
+      "transliteration": "JeG LIKer enERgiEN din, den SMITter.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T02:06:59.920305"
     }
   ],
-  "last_updated": "2026-11-29T20:33:48.316586"
+  "last_updated": "2026-12-01T02:06:59.920305"
 }

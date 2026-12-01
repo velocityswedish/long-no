@@ -771,7 +771,39 @@
     {
       "category": "Gratitude",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-29T20:33:48.338580"
+  "last_updated": "2026-12-01T02:06:59.938000"
 }
