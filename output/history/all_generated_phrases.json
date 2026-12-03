@@ -27015,7 +27015,399 @@
       "transliteration": "HVA om jeg STAR-ter med SLUT-ten",
       "category": "Creativity",
       "generated_at": "2026-12-02T10:57:23.890624"
+    },
+    {
+      "english": "I need to refill my prescription.",
+      "norwegian": "Jeg trenger å fornye resepten min.",
+      "transliteration": "YEG trenger å FOR-nye re-SEPTEN min.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Can you help me find it?",
+      "norwegian": "Kan dere hjelpe meg å finne den?",
+      "transliteration": "kan de-re HJELPE meg å FIN-ne den?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Do I have any interactions?",
+      "norwegian": "Kan dette virke sammen med det jeg tar?",
+      "transliteration": "kan DET-te VIR-ke SAM-men med det jeg TAR?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Where do I register as a patient?",
+      "norwegian": "Hvor registrerer jeg meg som pasient?",
+      "transliteration": "hvor re-GIS-tre-rer jeg meg som PA-si-ent?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "My blood pressure feels high.",
+      "norwegian": "Blodtrykket mitt føles høyt.",
+      "transliteration": "blod-TRYK-ket MITT fø-les HØYT.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Can you check my symptoms quickly?",
+      "norwegian": "Kan du sjekke symptomene mine raskt?",
+      "transliteration": "kan DU SJEKK-e symtOM-e-ne mi-ne raskt?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Do you have a pharmacist available?",
+      "norwegian": "Har dere en farmasøyt tilgjengelig?",
+      "transliteration": "har de-re en far-ma-SØYT til-gjenGE-lig?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Is breakfast included for my booking?",
+      "norwegian": "Er frokosten inkludert i bestillingen min?",
+      "transliteration": "Er FROKOSTEN inkludert i BESTILLINGEN min?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "What time is check-in exactly?",
+      "norwegian": "Hvilken tid er innsjekk nøyaktig?",
+      "transliteration": "HVILKEN tid er INNSJEKK nøyaktig?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Can I have a city map, please?",
+      "norwegian": "Kan jeg få et bykart, takk?",
+      "transliteration": "Kan jeg få et BYKART, Takk?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Do you offer airport shuttle service?",
+      "norwegian": "Tilbyr dere transport til flyplassen?",
+      "transliteration": "Tilbyr DERE transport til FLYPLASSEN?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "How much is parking per night?",
+      "norwegian": "Hvor mye koster parkering per natt?",
+      "transliteration": "Hvor mye KOSTER parkering per NATT?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Is there a desk I can use?",
+      "norwegian": "Finnes det et skrivebord jeg kan bruke?",
+      "transliteration": "Finnes det et SKRIVEBORD jeg kan BRUKE?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Where can I find ice and cups?",
+      "norwegian": "Hvor finner jeg is og glass?",
+      "transliteration": "Hvor finNER jeg IS og GLASS?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Bring your best stories, I’m listening.",
+      "norwegian": "Ta med dine beste historier, jeg lytter.",
+      "transliteration": "TA med DIne BES-te HIS-to-ri-er, JEG LYT-ter",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "To new friends, clink and smile!",
+      "norwegian": "Skål for nye venner, skålen går!",
+      "transliteration": "SKÅL for NY-e VEN-ner, SKÅ-len GÅR!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Let’s toast to the host first.",
+      "norwegian": "La oss skåle for verten først.",
+      "transliteration": "LA oss SKÅ-le for VER-ten FØRST",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Who wants the first game, hands up?",
+      "norwegian": "Hvem vil ha første spillet, hendene opp?",
+      "transliteration": "Hvem vil ha FØR-ste SPIL-let, HEN-dene OPP?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Cake smells amazing, cut me a piece!",
+      "norwegian": "Kaken lukter utrolig godt, gi meg et stykke!",
+      "transliteration": "KA-ken LUK-ter UTROLIG GODT, gi meg et STYK-ke!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Music up, voices up, we’re doing it.",
+      "norwegian": "Mer musikk, mer prat, vi kjører.",
+      "transliteration": "ME R mu-sikk, ME r PRAT, vi KJØR-er",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "After this, we’ll clean up together.",
+      "norwegian": "Etterpå rydder vi sammen, rolig og greit.",
+      "transliteration": "ET-ter-på RYd-der vi SAM-men, RO-lig og GREIT",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Your smile is contagious, seriously.",
+      "norwegian": "Smilet ditt smitter virkelig.",
+      "transliteration": "SMI-let ditt SMIT-ter VIR-ke-LIG.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I want to hear your story.",
+      "norwegian": "Jeg vil høre historien din.",
+      "transliteration": "JEG VIL HØ-re HIs-to-RI-en DIN.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Let’s find something spontaneous tonight.",
+      "norwegian": "La oss finne noe spontant i kveld.",
+      "transliteration": "LA OSS FIN-ne NOE SPON-tANT i KVELD.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Would you like to share a playlist?",
+      "norwegian": "Vil du dele en spilleliste med meg?",
+      "transliteration": "VIL DU DE-le en SPIL-le-LIS-te MED meg?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Come closer, I want to talk.",
+      "norwegian": "Kom nærmere, jeg vil snakke.",
+      "transliteration": "KOM NÆR-me-re, JEG VIL SNAK-ke.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "What’s your favorite kind of date?",
+      "norwegian": "Hva er din favoritt type date?",
+      "transliteration": "HVA ER din FA-vo-RITT TY-pe DATE?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I’m into you, just so you know.",
+      "norwegian": "Jeg er skikkelig interessert i deg.",
+      "transliteration": "JEG ER SKIK-ke-LIG IN-te-RES-sert i DEG.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Choose silence, then move forward",
+      "norwegian": "Velg stillhet, så går du videre.",
+      "transliteration": "VELG stillhet, sa GAR du VIDERE.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Let your yes mean something",
+      "norwegian": "La ja-et ditt bety noe.",
+      "transliteration": "LA JA-et ditt BETY no.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "You can be firm and warm",
+      "norwegian": "Du kan være tydelig og varm samtidig.",
+      "transliteration": "DU kan VERe TYDELIG og VARM SAMTIDIG.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Keep promises to yourself first",
+      "norwegian": "Hold løftene til deg selv først.",
+      "transliteration": "HOLD LØFTENE til deg SELV FØRST.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Learn the pattern, not the person",
+      "norwegian": "Se mønsteret, ikke bare personen.",
+      "transliteration": "SE MØNSTERET, ikke BARE personen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Don’t win, aim for truth",
+      "norwegian": "Ikke vinn, strev etter sannhet.",
+      "transliteration": "IKKE VINN, STREV etter SANNHET.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Ask for what you need",
+      "norwegian": "Be om det du trenger, direkte.",
+      "transliteration": "BE om det du TRENGER, DIREKTE.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Can we start over, right now?",
+      "norwegian": "Kan vi starte på nytt, akkurat nå?",
+      "transliteration": "Kan vi STARte på NYTT, akkuRAT nå?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I can do the laundry today.",
+      "norwegian": "Jeg kan ta klesvasken i dag.",
+      "transliteration": "Jeg kan ta KLESvasKEN i DAG.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "You matter, even when we're tired.",
+      "norwegian": "Du betyr noe, selv når vi er slitne.",
+      "transliteration": "Du BETYR noe, SELV når vi ER SLITNE.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Let the kids have their space.",
+      "norwegian": "La barna få sin egen plass.",
+      "transliteration": "La BARna få siN EGEN PLASS.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I’ll be gentle, promise.",
+      "norwegian": "Jeg skal være snill, lover.",
+      "transliteration": "Jeg skal VÆRE SNILL, loVER.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "We can talk after dinner, okay?",
+      "norwegian": "Vi kan snakke etter middagen, ok?",
+      "transliteration": "Vi kan SNAKKE etTER MIDdaGEN, ok?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Thanks for making room for me.",
+      "norwegian": "Takk for at du gjorde plass til meg.",
+      "transliteration": "TAKK for at du GJORde PLASS til MEg.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I end the day with kindness.",
+      "norwegian": "Jeg avslutter dagen med vennlighet.",
+      "transliteration": "JEG avSLUTter daGEN med VENnligHEt.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "My thoughts can change, right now.",
+      "norwegian": "Tankene mine kan endre seg nå.",
+      "transliteration": "TANkene miNE kan ENdre seg NA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I choose calm over dramatic explanations.",
+      "norwegian": "Jeg velger ro framfor dramatiske forklaringer.",
+      "transliteration": "JEG VELger RO framFOR DRAMaTisKE FORklaRINger.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I take one sip of water.",
+      "norwegian": "Jeg tar en slurk vann nå.",
+      "transliteration": "JEG tar EN slurk vann NA.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I let my shoulders drop, slowly.",
+      "norwegian": "Jeg lar skuldrene falle, sakte.",
+      "transliteration": "JEG lar SKULdrEne falLE, SAKte.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I tidy one digital thing, too.",
+      "norwegian": "Jeg rydder ett digitalt rot også.",
+      "transliteration": "JEG RYdder ett DIgiTALT ROT også.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I talk to myself, softly and fair.",
+      "norwegian": "Jeg snakker til meg selv, rolig og rettferdig.",
+      "transliteration": "JEG SNAkker til MEG selv, ROlig og RETTferdig.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I exhale, and the day loosens.",
+      "norwegian": "Jeg puster ut, og dagen slipper taket.",
+      "transliteration": "jeg puster UT, og DAGEN SLIPPer TAket",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Let your shoulders drop, just now.",
+      "norwegian": "La skuldrene falle, helt nå.",
+      "transliteration": "la SKULdrEne FALLE, helT NÅ",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I choose one kind thought, then another.",
+      "norwegian": "Jeg velger én snill tanke, og så en til.",
+      "transliteration": "jeg VELger EN SNILL TANke, og SÅ en TIL",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "Peace can be quiet, not perfect.",
+      "norwegian": "Indre fred kan være stille, ikke perfekt.",
+      "transliteration": "INDre FRED kan VÆRE STILle, ikke PERfekt",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I stop negotiating with my worries.",
+      "norwegian": "Jeg slutter å forhandle med bekymringene.",
+      "transliteration": "jeg SLUTter å FORhandle med BEKymringene",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "My breath returns me to myself.",
+      "norwegian": "Pusten bringer meg tilbake til meg.",
+      "transliteration": "PUSten BRINger meg TILbake til MEG",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T15:07:33.856024"
+    },
+    {
+      "english": "I’ll be steady, even if I wobble.",
+      "norwegian": "Jeg skal være stødig, selv om jeg gynger.",
+      "transliteration": "jeg SKAL være STØdig, selv OM jeg GYNger",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-03T15:07:33.856024"
     }
   ],
-  "last_updated": "2026-12-02T10:57:23.890624"
+  "last_updated": "2026-12-03T15:07:33.856024"
 }
