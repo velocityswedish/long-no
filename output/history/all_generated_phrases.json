@@ -27799,7 +27799,399 @@
       "transliteration": "SEL-ger dere NY-bak-te JEK-s?",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-12-04T20:53:53.301974"
+    },
+    {
+      "english": "I’m choosing calm over panic.",
+      "norwegian": "Jeg velger ro framfor panikk.",
+      "transliteration": "Jeg velger RO framfor paNIKK.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Hope feels possible, not forced.",
+      "norwegian": "Håp føles mulig, ikke tvunget.",
+      "transliteration": "Håp føles MULIG, ikke TVUNGET.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I can start again, slowly.",
+      "norwegian": "Jeg kan starte på nytt, sakte.",
+      "transliteration": "Jeg kan starTE på NYTT, SAKTE.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Today I hold hope loosely.",
+      "norwegian": "I dag holder jeg håpet løst.",
+      "transliteration": "I DAG HOLDeR jeg håPET løst.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’m listening for what works.",
+      "norwegian": "Jeg lytter etter det som virker.",
+      "transliteration": "Jeg LYTter etter det som VIRker.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’m making room for a new try.",
+      "norwegian": "Jeg lager plass til et nytt forsøk.",
+      "transliteration": "Jeg LAger plass til et NYTT forSØK.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Even one good moment matters.",
+      "norwegian": "Selv ett godt øyeblikk betyr noe.",
+      "transliteration": "SElv ett GODT ØyeBLIKk betyr NOE.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Where do I get my passport stamp?",
+      "norwegian": "Hvor får jeg passstempelet?",
+      "transliteration": "Hvor får jeg pass-STEM-pelet?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Can I use self check-in here?",
+      "norwegian": "Kan jeg bruke selvinnsjekk her?",
+      "transliteration": "Kan jeg bru-ke SELV-inn-sjekk her?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I need a suitcase trolley, please.",
+      "norwegian": "Jeg trenger en bagasjevogn, vær så snill.",
+      "transliteration": "Jeg trenger en ba-ga-sje-VOGN, vær så SNILL.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Is there a baggage delivery service?",
+      "norwegian": "Har dere levering av bagasje?",
+      "transliteration": "Har de-re LEV-ring av ba-ga-sje?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "My bag is missing, what now?",
+      "norwegian": "Bagen min er borte, hva gjør jeg nå?",
+      "transliteration": "BA-gen min er borte, hva GJOR jeg nå?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "How do I claim delayed baggage?",
+      "norwegian": "Hvordan kan jeg melde forsinket bagasje?",
+      "transliteration": "Hvor-DAN kan jeg MEL-de for-SIN-ket ba-ga-sje?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Do you have a lost and found desk?",
+      "norwegian": "Hvor er hittegods, eller en skranke for det?",
+      "transliteration": "Hvor er HIT-te-gods, el-ler en SKRAN-ke for det?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I reward progress, not just results.",
+      "norwegian": "Jeg belønner framgang, ikke bare resultatene.",
+      "transliteration": "Jeg beLØNNer FRAMgang, ikke BARe reSULTAtene.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I take one step, then adjust.",
+      "norwegian": "Jeg tar ett steg, og justerer underveis.",
+      "transliteration": "Jeg tar ETT STEG, og JUSterer UTenveis.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "When I stall, I lower the bar.",
+      "norwegian": "Når jeg står fast, senker jeg lista.",
+      "transliteration": "Når jeg STÅR fast, SENker jeg LIS ta.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I keep going even without excitement.",
+      "norwegian": "Jeg fortsetter, selv om jeg ikke føler begeistring.",
+      "transliteration": "Jeg FORtset ter, selv om jeg ikke FØler beGEIString.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I set a timer, then I begin.",
+      "norwegian": "Jeg stiller en tidtaker, så begynner jeg.",
+      "transliteration": "Jeg stilLer en TITtaKER, så beGYNner jeg.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I choose comfort, then do the work.",
+      "norwegian": "Jeg velger ro, og så gjør jeg jobben.",
+      "transliteration": "Jeg VELger RO, og så GJØR jeg JOBben.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "My why gets louder than my mood.",
+      "norwegian": "Grunnen min blir høyere enn humøret.",
+      "transliteration": "GRUNnen min BLIR HØYere enn HUmøret.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Thanks for owning it, I forgive.",
+      "norwegian": "Takk for at du innrømmer det, jeg tilgir.",
+      "transliteration": "TAkk for at du INNRØmmer det, jeg TILgir.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I forgive you, and I won't punish.",
+      "norwegian": "Jeg tilgir deg, og jeg kommer ikke til å straffe.",
+      "transliteration": "Jeg TILgir deg, og jeg KOMmer ikke til å STrAFFE.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I want peace, not revenge anymore.",
+      "norwegian": "Jeg vil ha fred, ikke hevn lenger.",
+      "transliteration": "Jeg vil ha FRED, ikke HEvn LENGer.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Let’s be gentle, starting right now.",
+      "norwegian": "La oss være milde, fra nå av.",
+      "transliteration": "La oss VÆre MILde, FRA nå av.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "You did wrong, I still choose mercy.",
+      "norwegian": "Du gjorde feil, jeg velger likevel barmhjertighet.",
+      "transliteration": "Du GJORde FEIL, jeg VELger LIKEVEL barmHJERTighet.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’ll stop re-living that moment.",
+      "norwegian": "Jeg skal slutte å gjenoppleve det øyeblikket.",
+      "transliteration": "Jeg skal SLUTte å gjenOPpleve DET ØYeBLikket.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’m ready to let go of blame.",
+      "norwegian": "Jeg er klar til å slippe taket i skylden.",
+      "transliteration": "Jeg er KLA_R til å SLIPpe TAket i SKYlden.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Ask about bunad colors for meaning.",
+      "norwegian": "Kan du fortelle hva bunad-fargene betyr?",
+      "transliteration": "KAN du for TEL-le hva BUNAD far-gene BETYR?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Trylefse with coffee after a hike.",
+      "norwegian": "Vil du smake lefse og kaffe etter turen?",
+      "transliteration": "VIL du SMÅKe LEFse og KAFfe et-ter TU-ren?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Learn the story behind the flag day.",
+      "norwegian": "Hva handler flaggdagen deres om?",
+      "transliteration": "HVA HAND-ler flagg-dAgen de-res OM?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Where do you hang wreaths in winter?",
+      "norwegian": "Hvor pleier dere å henge kranser om vinteren?",
+      "transliteration": "HVOR PLEI-er de RÅ å HEN-ge KRANser OM VIN-ter-en?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Do people read old letters at Christmas?",
+      "norwegian": "Leser dere gamle brev sammen på julaften?",
+      "transliteration": "LE-ser de RÅG-EL-breV SAM-men på JU-laf-ten?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Share a warm candlelit walk at Advent.",
+      "norwegian": "Skal vi ta en rolig tur med lys i adventstiden?",
+      "transliteration": "SKAL vi TA en RO-lig TUR med LYS i AD-vent sti-den?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "How do you celebrate sami culture respectfully?",
+      "norwegian": "Hvordan feirer dere samisk kultur på en respektfull måte?",
+      "transliteration": "HVO- dan FEI-rer de re SA-MISK KUL-tur på en RE-spetF-ful mate?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I want to understand you, deeply.",
+      "norwegian": "Jeg vil forstå deg, helt inn i det.",
+      "transliteration": "Jeg vil forSTÅ deg, HELT inn i det.",
+      "category": "Love",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’m here, even when it’s tough.",
+      "norwegian": "Jeg er her, selv når det er tøft.",
+      "transliteration": "Jeg ER her, SELV når det er TØFT.",
+      "category": "Love",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Tell me, what you’re afraid of.",
+      "norwegian": "Si meg, hva du er redd for.",
+      "transliteration": "Si meg, hva du er REDD for.",
+      "category": "Love",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Your pace is welcome here, always.",
+      "norwegian": "Tempoet ditt passer her, alltid.",
+      "transliteration": "TEMpoet ditt PASser her, ALLTID.",
+      "category": "Love",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I choose kindness, no matter what.",
+      "norwegian": "Jeg velger vennlighet, uansett.",
+      "transliteration": "Jeg VELger VENnlighet, UNansett.",
+      "category": "Love",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Let’s start again, with fresh honesty.",
+      "norwegian": "La oss starte på nytt, med ærlighet.",
+      "transliteration": "La oss STARte på NYTT, med ÆRlighet.",
+      "category": "Love",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’ll listen without fixing you.",
+      "norwegian": "Jeg lytter uten å prøve å fikse deg.",
+      "transliteration": "Jeg LYTter uten å PRØVE å FIKSE deg.",
+      "category": "Love",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I texted you my availability.",
+      "norwegian": "Jeg sendte deg min tilgjengelighet på SMS.",
+      "transliteration": "YEG sendte dEG min TILgjengelighet på ESMES",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Could you resend that message, please?",
+      "norwegian": "Kan du sende meldingen på nytt, vær så snill?",
+      "transliteration": "KAN du SENde MELdingen på NYTT, VÆR så SNILL",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I need your banking details.",
+      "norwegian": "Jeg trenger bankopplysningene dine.",
+      "transliteration": "YEG TRENger BANKopplysningene DIne",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Thanks, got it, replying now.",
+      "norwegian": "Takk, jeg fikk den, jeg svarer nå.",
+      "transliteration": "TAKK, YEG FIKK den, YEG SVARer NÅ",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "Can you call from a private number?",
+      "norwegian": "Kan du ringe fra et privat nummer?",
+      "transliteration": "KAN du RINGe FRA et PRIvat NUMmer",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’ll be at home around six.",
+      "norwegian": "Jeg er hjemme rundt seks.",
+      "transliteration": "YEG er HEMme RUNT SEKS",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "What’s the fastest way to reach you?",
+      "norwegian": "Hva er den raskeste måten å nå deg på?",
+      "transliteration": "VA er DEN RASkeSTe MÅten å NÅ deg på",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’m ready to speak my truth",
+      "norwegian": "Jeg er klar til å si min sannhet",
+      "transliteration": "JEg er KLAR til å SI min SANnhET",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I can ask for help, anytime",
+      "norwegian": "Jeg kan be om hjelp når som helst",
+      "transliteration": "JEG kan BE om HJELp når SOM helst",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I handle uncertainty with calm focus",
+      "norwegian": "Jeg møter usikkerhet med rolig fokus",
+      "transliteration": "JEG MØter uSIkkERhet med ROlig FOkus",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "My boundaries are strong and respectful",
+      "norwegian": "Mine grenser er tydelige og respektfulle",
+      "transliteration": "MiNE GRENser er TYEdiGE og reSPEKtfUlle",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I trust my timing, not perfection",
+      "norwegian": "Jeg stoler på min timing, ikke perfeksjon",
+      "transliteration": "JEG STOler på min TIMing, ikke perFEKSjon",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I can disagree without being harsh",
+      "norwegian": "Jeg kan være uenig uten å være krass",
+      "transliteration": "JEG kan VÆre uENig uten å VÆre KRASS",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I deserve space to breathe and think",
+      "norwegian": "Jeg fortjener plass til å puste og tenke",
+      "transliteration": "JEG FORtjENER plass til å PUSTe og TENke",
+      "category": "Confidence",
+      "generated_at": "2026-12-05T20:32:16.079875"
     }
   ],
-  "last_updated": "2026-12-04T20:53:53.301974"
+  "last_updated": "2026-12-05T20:32:16.079875"
 }
