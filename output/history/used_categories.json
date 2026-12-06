@@ -931,7 +931,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-05"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-06"
     }
   ],
-  "last_updated": "2026-12-05T20:32:16.105400"
+  "last_updated": "2026-12-06T20:34:01.068920"
 }

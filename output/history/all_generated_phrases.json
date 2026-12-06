@@ -28191,7 +28191,399 @@
       "transliteration": "JEG FORtjENER plass til å PUSTe og TENke",
       "category": "Confidence",
       "generated_at": "2026-12-05T20:32:16.079875"
+    },
+    {
+      "english": "I’m feeling tender, not weak",
+      "norwegian": "Jeg kjenner meg øm, ikke svak.",
+      "transliteration": "Jeg KJENner meg øm, ikke SVEAK.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I’m letting calm take the lead",
+      "norwegian": "Jeg lar roen ta styringen.",
+      "transliteration": "Jeg lar ROen ta STYRingen.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "This is anger with a purpose",
+      "norwegian": "Dette er sinne med mening.",
+      "transliteration": "DET te er SINne med MENing.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I feel embarrassed, but I can breathe",
+      "norwegian": "Jeg føler meg flau, men jeg puster rolig.",
+      "transliteration": "Jeg FØler meg FLAU, men jeg PUSTER roLIG.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I’m proud, and I want to share",
+      "norwegian": "Jeg er stolt, og jeg vil dele det.",
+      "transliteration": "Jeg er STOLT, og jeg VI L deLE det.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "A wave of gratitude just hit me",
+      "norwegian": "En bølge av takknemlighet traff meg akkurat nå.",
+      "transliteration": "En BØLge av TAAKneMELighet TRAFF meg AKKurat nå.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I feel restless, so I stretch",
+      "norwegian": "Jeg er urolig, så jeg strekker på meg.",
+      "transliteration": "Jeg er UROlig, så jeg STREKker på meg.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Where can I grab a visitor badge?",
+      "norwegian": "Hvor kan jeg hente en besøksbrikke?",
+      "transliteration": "VOHR kan YEG hente en BE-SOKS-brikke?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I need help setting up my email.",
+      "norwegian": "Jeg trenger hjelp med å sette opp e-posten.",
+      "transliteration": "YEG tren-ger HJELP med ah SET-te OP ee-POST-en.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Who handles office supplies orders?",
+      "norwegian": "Hvem bestiller kontorrekvisita her?",
+      "transliteration": "HVem be-STIL-ler KON-tor-rek-vi-SI-ta heer?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Can someone fix this broken mouse?",
+      "norwegian": "Kan noen fikse den ødelagte musa?",
+      "transliteration": "kan NOE-n fik-se den UDe-LA-gte MU-sa?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "My keycard still won’t open the door.",
+      "norwegian": "Kortet mitt åpner fortsatt ikke døra.",
+      "transliteration": "KORT-et mitt A-Pner FORT-satt IK-ke DØ-ra.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Is there a printer that scans too?",
+      "norwegian": "Finnes det en skriver som også skanner?",
+      "transliteration": "FIN-nes det en SKRI-ver som OGSÅ SKAN-ner?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Please add me to the all-hands invite.",
+      "norwegian": "Kan du legge meg til på allemøtet?",
+      "transliteration": "kan du LEG-ge MEG til på AL-le-MØT-et?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I just felt joy come through.",
+      "norwegian": "Jeg kjente gleden komme gjennom meg.",
+      "transliteration": "JEg KJENte GLEden KOMme gjennom meg.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Small wins make me glow today.",
+      "norwegian": "Små seire gjør meg glad i dag.",
+      "transliteration": "små SEIrer GJØR meg GLAD i DAG.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I’m celebrating, even in silence.",
+      "norwegian": "Jeg feirer, selv i stillhet.",
+      "transliteration": "JEg FEIrer, SELV i STILLhet.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "A clean room feels like therapy.",
+      "norwegian": "Et ryddig rom gir meg ren glede.",
+      "transliteration": "ET RYDdi ROM GIr meg REN GLEde.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Unexpected ease, and my mood lifts.",
+      "norwegian": "Uventet letthet, og humøret mitt løfter seg.",
+      "transliteration": "UVENTet LETthet, og HUMøret MITT LØFter SEG.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I’m enjoying every sip right now.",
+      "norwegian": "Jeg nyter hvert eneste slurk akkurat nå.",
+      "transliteration": "JEg NYter HVERT ENeste SLURk AKKurat nå.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "That fresh air is pure joy.",
+      "norwegian": "Den friske luften er ren glede.",
+      "transliteration": "DEN FRIske LUften er REN GLEde.",
+      "category": "Joy",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Is the wind from the sea?",
+      "norwegian": "Kommer vinden inn fra sjøen?",
+      "transliteration": "KOM-mer VIN-den INN fra SJØ-en?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Does it feel brighter out there?",
+      "norwegian": "Er det lysere ute nå?",
+      "transliteration": "ER det LYS-ere UTE NA nå?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "How’s the rain falling, light or heavy?",
+      "norwegian": "Hvordan regner det, svakt eller kraftig?",
+      "transliteration": "HVISK-ken REgner det, svakt eller KRAF-tig?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I can smell wet grass today.",
+      "norwegian": "Jeg kan lukte vått gress i dag.",
+      "transliteration": "JEG kan LUK-te VATT GRESs i DAG.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Is there any fog on the road?",
+      "norwegian": "Er det litt tåke på veien?",
+      "transliteration": "ER det LITT TÅ-ke på VEI-en?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Feels like the air is a bit damp.",
+      "norwegian": "Det kjennes som om lufta er litt fuktig.",
+      "transliteration": "DET KJEN-nes som OM LUFT-a er LITT FUK-tig.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Are the sidewalks getting slippery?",
+      "norwegian": "Blir fortauene glatte nå?",
+      "transliteration": "BLIR FOR-tau-ene GLAT-te nå?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "You listened, and it mattered",
+      "norwegian": "Du lyttet, og det betydde noe",
+      "transliteration": "Du LYTTET, og det BETYdde noe",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I’m glad you checked on me",
+      "norwegian": "Jeg er glad du sjekket på meg",
+      "transliteration": "JEG er glad du SJEKKet på meg",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Go easy on yourself today, okay?",
+      "norwegian": "Ta det med ro i dag, ok?",
+      "transliteration": "TA det med RO i dag, ok",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Your calm presence helps me focus",
+      "norwegian": "Din rolige tilstedeværelse hjelper meg å fokusere",
+      "transliteration": "Din ROlige TILstedeVÆRelse HJelper meg å FU-sko-re",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I can tell you meant well",
+      "norwegian": "Jeg skjønner at du mente det godt",
+      "transliteration": "JEG SKJØnner at du MENte det GODT",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "No judgment, just support from me",
+      "norwegian": "Ingen dom, bare støtte fra meg",
+      "transliteration": "I-NGEN DOM, BARe støtte fra meg",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "That’s such a gentle way to ask",
+      "norwegian": "Det er en så myk måte å spørre på",
+      "transliteration": "Det er en så MYK måte å SPØRre på",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I’m really thankful for your honest feedback.",
+      "norwegian": "Jeg er virkelig takknemlig for den ærlige tilbakemeldingen din.",
+      "transliteration": "JEG er VIRKELIG TAKKNEMLIG for den ÆRLIGE tilbakemELdingen din.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Thanks for helping me find the right answer.",
+      "norwegian": "Takk for at du hjalp meg å finne riktig svar.",
+      "transliteration": "TAKK for at DU HJELPTE meg å FINNE RIKTIG svar.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "That call meant a lot, thank you.",
+      "norwegian": "Den samtalen betydde mye, tusen takk.",
+      "transliteration": "DEN SAMtalen BETØD mye, TUsen TAKK.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Thank you for taking care of the details.",
+      "norwegian": "Tusen takk for at du tok hånd om alle detaljene.",
+      "transliteration": "TUsen TAKK for at DU tok HÅND om ALLE detaljene.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I appreciate you standing up for me.",
+      "norwegian": "Jeg setter pris på at du stod opp for meg.",
+      "transliteration": "JEG SETter PRIS på at DU STOd opp for MEg.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "You made it easier with your steady help.",
+      "norwegian": "Du gjorde det lettere med den rolige hjelpen din.",
+      "transliteration": "DU GJORde det LETtere med den ROlige HJELpen din.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I’m grateful you stayed with the problem.",
+      "norwegian": "Jeg er takknemlig for at du ble værende med problemet.",
+      "transliteration": "JEG er TAKKnemlig for at DU ble VÆRenDe med PROblemet.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I want to deposit money by cash",
+      "norwegian": "Jeg vil sette inn penger i kontanter.",
+      "transliteration": "YEG vil SET-te INN PEN-ger i KONT-an-ter.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Can you cancel this transfer?",
+      "norwegian": "Kan du stoppe denne overføringen?",
+      "transliteration": "KAN du STOP-pe DEN-ne o-ver-FØR-in-gen?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "How long does a transfer take?",
+      "norwegian": "Hvor lenge tar en overføring?",
+      "transliteration": "VOR LEN-ge TAR en o-ver-FØR-ing?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I received a transfer I did not make",
+      "norwegian": "Jeg har fått en overføring jeg ikke har gjort.",
+      "transliteration": "JEG har FÅTT en o-ver-FØR-ing jeg IK-ke har GJORT.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Can I set up a standing order?",
+      "norwegian": "Kan jeg opprette en fast overføring?",
+      "transliteration": "KAN jeg opp-RET-te en FAST o-ver-FØR-ing?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "What is my account number?",
+      "norwegian": "Hva er kontonummeret mitt?",
+      "transliteration": "VA er KON-to-num-mer-et MITT?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Where do I find my IBAN?",
+      "norwegian": "Hvor finner jeg IBAN-koden?",
+      "transliteration": "VOR FIN-ner jeg i-BAN KO-den?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Bro, where are you right now?",
+      "norwegian": "Bro, hvor er du akkurat nå?",
+      "transliteration": "bro, HVO R er du AKKurat nå",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I m stuck, I can t move.",
+      "norwegian": "Jeg er helt kjørt, jeg får ikke gått.",
+      "transliteration": "JEg er HELT KJØRT, jeG FÅR ikke GÅT",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "That s not funny, for real.",
+      "norwegian": "Det der er ikke morsomt, seriøst.",
+      "transliteration": "det DER er ikke MORsomt, seRIøst",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Hold up, show me that.",
+      "norwegian": "Vent litt, vis meg det du mener.",
+      "transliteration": "vent LITT, VIS meg det DU MEner",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "You re talking big, prove it.",
+      "norwegian": "Du snakker stort, vis det da.",
+      "transliteration": "DU SNAKker STORT, VIS det da",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "I m broke, not even joking.",
+      "norwegian": "Jeg er blakk, og jeg tuller ikke.",
+      "transliteration": "JEg er BLakk, og jeG TULler ikke",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T20:34:01.043040"
+    },
+    {
+      "english": "Don t drag me into drama.",
+      "norwegian": "Ikke dra meg inn i drama.",
+      "transliteration": "IKke DRa meg inn i DRAmA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-06T20:34:01.043040"
     }
   ],
-  "last_updated": "2026-12-05T20:32:16.079875"
+  "last_updated": "2026-12-06T20:34:01.043040"
 }
