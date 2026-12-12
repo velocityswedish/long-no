@@ -30151,7 +30151,399 @@
       "transliteration": "SLIPP SKYLD Følelsen, og GÅ tilbake til det du GJØR",
       "category": "Balance",
       "generated_at": "2026-12-11T05:55:43.817326"
+    },
+    {
+      "english": "Stay steady, even when bored",
+      "norwegian": "Hold deg jevn, selv når det er kjedelig",
+      "transliteration": "Hold deg JEVN, SELV når det er KJEdeLIG",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Keep going, not because you feel it",
+      "norwegian": "Fortsett, ikke fordi du føler det",
+      "transliteration": "ForTS...ETT, ikke forDI du FØLer det",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I can do the boring part too",
+      "norwegian": "Jeg kan også gjøre den kjedelige delen",
+      "transliteration": "JEG kan ogSÅ GJØre den KJEdeLIGe DELen",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "When it’s hard, I slow down",
+      "norwegian": "Når det er hardt, roer jeg meg ned",
+      "transliteration": "Når det er HARDt, RØrer JEG meg NED",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Show up quietly, just keep working",
+      "norwegian": "Møt opp stille, bare fortsett å jobbe",
+      "transliteration": "MØT opp STIlt, bare forTS...ETT å JOBbe",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I don’t need motivation, just a plan",
+      "norwegian": "Jeg trenger ikke motivasjon, bare en plan",
+      "transliteration": "JEG trenGER ikke moTIvaSjon, baRE en PLAN",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Aim small, but aim every day",
+      "norwegian": "Sikt lavt, men sikt hver dag",
+      "transliteration": "SIkt LAUgt, men SIkt HVER DAG",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Notice your hands, then smile softly",
+      "norwegian": "Legg merke til hendene dine, og smil mykt.",
+      "transliteration": "LEG G merke til HE NDene di ne, og SMIL mykt.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Feel your shoulders, choose ease",
+      "norwegian": "Kjenn på skuldrene, og velg ro.",
+      "transliteration": "KJENN på SKUL drene, og VELG RO.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Look for something kind in the moment",
+      "norwegian": "Finn noe snilt i det som skjer nå.",
+      "transliteration": "FINN NOE SNILT i det som SKJER nå.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Let your breath be ordinary and free",
+      "norwegian": "La pusten bare være vanlig og fri.",
+      "transliteration": "LA PUS ten bare VERe VAN lig og FRI.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Listen for texture in the soundscape",
+      "norwegian": "Hør etter tekstur i lydene rundt deg.",
+      "transliteration": "HØR et ter TEKstur i LYdene rundt deg.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Relax your eyebrows, soften the forehead",
+      "norwegian": "Slapp av i brynene, og myk pannen.",
+      "transliteration": "SLAPP av i BRYne ne, og MYK pan nen.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Notice your clothing, right where it touches",
+      "norwegian": "Legg merke til klærne, akkurat der de treffer huden.",
+      "transliteration": "LEG G merke til KLÆrne, AKK u rat der de TREFfer HUDen.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Which sauna etiquette should I know?",
+      "norwegian": "Hvilke sauneskikker bør jeg kjenne til?",
+      "transliteration": "Hvilke saunESKIKKer bØr jeg KJENne til",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Do people sing hymns together here?",
+      "norwegian": "Synger folk salmer sammen her?",
+      "transliteration": "SYNGer folk SALmer SAMmen her",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "When is the best time to visit?",
+      "norwegian": "Når er det beste tidspunktet å besøke?",
+      "transliteration": "NÅr er det BESte TIDspunktet å BEsøke",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Is there a tradition for Easter eggs?",
+      "norwegian": "Finnes det en skikk med påskeegg her?",
+      "transliteration": "FINnes det en S KIKk med PÅskeegg her",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "What’s your local tradition for St. Hans?",
+      "norwegian": "Hva er den lokale tradisjonen for Sankthans?",
+      "transliteration": "Hva er den LOkale traDI Sjo nen for SANKthans",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Do you exchange small gifts on birthdays?",
+      "norwegian": "Utveksler dere små gaver på bursdager?",
+      "transliteration": "UTveksler dere SMÅ GAver på BURsdager",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "How do you celebrate a graduation?",
+      "norwegian": "Hvordan feirer dere skoleavslutning?",
+      "transliteration": "HVISdan feirer dere SKO le av SLUTning",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I forgive you, no more punishment.",
+      "norwegian": "Jeg tilgir deg, uten mer straff.",
+      "transliteration": "Jeg TILgir deg, UTEN mer STRAFF.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I’m letting this go for us.",
+      "norwegian": "Jeg lar dette gå, for oss.",
+      "transliteration": "Jeg lar DETTE gå, for OSS.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Forgive me too, if I was harsh.",
+      "norwegian": "Tilgi meg også, hvis jeg var hard.",
+      "transliteration": "TILgi meg også, hvis jeg var HARd.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Let’s stop the cold silence, okay?",
+      "norwegian": "La oss stoppe den kalde stillheten, ok?",
+      "transliteration": "La OSS stoppe den KALde STILLheten, ok?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I hear you, and I choose calm.",
+      "norwegian": "Jeg hører deg, og jeg velger ro.",
+      "transliteration": "Jeg HØRer deg, og jeg VELger RO.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "We can move forward, together.",
+      "norwegian": "Vi kan gå videre, sammen.",
+      "transliteration": "VI kan GÅ VIDere, SAMMEN.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I’m not keeping score anymore.",
+      "norwegian": "Jeg holder ikke regnskap lenger.",
+      "transliteration": "Jeg HOLder ikke REGnskAP lenGer.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Hi, I need to reach customer support.",
+      "norwegian": "Hei, jeg vil kontakte kundeservice.",
+      "transliteration": "HAY, jeg vIL konTAKte KUNdeSERvice.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I’m calling to change our appointment.",
+      "norwegian": "Jeg ringer for å endre avtalen vår.",
+      "transliteration": "jeg RINGER for å ENdre avTAlen VAR.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Is it okay to call you later today?",
+      "norwegian": "Er det greit om jeg ringer senere i dag?",
+      "transliteration": "er det GREIt om jeg RINGER SEnere i DAG?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Please confirm you got my voicemail.",
+      "norwegian": "Kan du bekrefte at du fikk telefonsvareren min?",
+      "transliteration": "kan du beKREFte at du FIKK teleFONsaVReN min?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I sent a short text, can you check?",
+      "norwegian": "Jeg har sendt en kort melding, kan du sjekke?",
+      "transliteration": "JEG har SENDt en KORT MENding, kan du SJEKke?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Sorry, I’ll call you back in an hour.",
+      "norwegian": "Beklager, jeg ringer deg tilbake om en time.",
+      "transliteration": "beKLAGER, jeg RINger DEG tilBAke OM en TIME.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Thanks, I’ll wait for your call.",
+      "norwegian": "Takk, jeg venter på samtalen din.",
+      "transliteration": "TAKK, jeg VENter på SAmtalen DIN.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I plan the first five minutes.",
+      "norwegian": "Jeg planlegger de første fem minuttene.",
+      "transliteration": "jeg PLAN-legger de FØR-ste FEM miNUt-te-ne",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I write it down, then act.",
+      "norwegian": "Jeg skriver det ned, og så handler jeg.",
+      "transliteration": "jeg SKRI-ver det NED, og SÅ HAND-ler jeg",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I choose one clear outcome today.",
+      "norwegian": "Jeg velger ett tydelig resultat i dag.",
+      "transliteration": "jeg VEL-ger ett TYde-lig re-SUL-tat i DAG",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I turn doubt into a checklist.",
+      "norwegian": "Jeg gjør tvil om til en sjekkliste.",
+      "transliteration": "jeg GJØR TVIL om til en SJEKK-lis-te",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Even messy work moves the needle.",
+      "norwegian": "Selv rotete arbeid flytter ting fram.",
+      "transliteration": "SELv RØ-te-te AR-beid FLYT-ter ting FRAM",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I ask, what’s the next proof?",
+      "norwegian": "Jeg spør meg selv, hva er neste bevis?",
+      "transliteration": "jeg SPØR meg SELV, hva er NES-te BE-vis",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I tell my brain, we start anyway.",
+      "norwegian": "Jeg sier til hjernen min, vi starter likevel.",
+      "transliteration": "jeg SIER til HJERN-en min, vi STAR-ter LI-ke-vel",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Hope is a warm habit, not luck.",
+      "norwegian": "Håp er en varm vane, ikke flaks.",
+      "transliteration": "Håp er en VARM vane, ikke FLAKS.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I hold hope while I do the next thing.",
+      "norwegian": "Jeg holder fast i håpet, mens jeg gjør neste ting.",
+      "transliteration": "Jeg HOlder fast i HÅPet, MENS jeg GJør NESte ting.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Today, I let hope be small and true.",
+      "norwegian": "I dag lar jeg håpet være lite, men ekte.",
+      "transliteration": "I DAG lar jeg HÅpet VÆRe LITE, men EKTE.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I ask myself, what feels hopeful right now?",
+      "norwegian": "Jeg spør meg selv, hva føles håpefullt akkurat nå?",
+      "transliteration": "Jeg SPØR meg SELV, hva føLES HÅpefullt AKkurat nå?",
+      "category": "Hope",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Hope keeps my voice steady, even quietly.",
+      "norwegian": "Håpet holder stemmen min rolig, også stille.",
+      "transliteration": "HÅpet HOLDer STEMmen min roLIG, også STILle.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I choose one brave minute of hope.",
+      "norwegian": "Jeg velger ett modig minutt med håp.",
+      "transliteration": "Jeg VELger ett MODig MINutt med HÅp.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "Even if it’s hard, I keep showing up.",
+      "norwegian": "Selv om det er tungt, møter jeg opp.",
+      "transliteration": "SELv om det er TUNGt, MØTer jeg OPP.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I’m doing my best, and it counts.",
+      "norwegian": "Jeg gjør mitt beste, og det teller.",
+      "transliteration": "Jei gør mitt BESte, og det TELler.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I can be nervous and still try.",
+      "norwegian": "Jeg kan være nervøs, og likevel prøve.",
+      "transliteration": "Jei kan VÆre NERvøs, og LIkeVel PRøve.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I believe I’ll learn from this.",
+      "norwegian": "Jeg tror jeg lærer av dette.",
+      "transliteration": "Jei TROR je lærER aV DETte.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I won’t shrink, I’ll stand steady.",
+      "norwegian": "Jeg krymper ikke, jeg står støtt.",
+      "transliteration": "Jei KRymper IKKE, je står STØTT.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "I deserve kindness, especially from myself.",
+      "norwegian": "Jeg fortjener vennlighet, også fra meg selv.",
+      "transliteration": "Jei FORtjener VENNlihet, Ågså fra MEG selv.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "It’s okay to take a moment.",
+      "norwegian": "Det er greit å ta et lite øyeblikk.",
+      "transliteration": "Det ER greit å ta et LITE ØyeBLIKk.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T05:54:58.918810"
+    },
+    {
+      "english": "My effort is worth showing.",
+      "norwegian": "Jeg kan vise innsatsen min, og det er nok.",
+      "transliteration": "Jei kan VIse INNsatSen min, og det er nok.",
+      "category": "Confidence",
+      "generated_at": "2026-12-12T05:54:58.918810"
     }
   ],
-  "last_updated": "2026-12-11T05:55:43.817326"
+  "last_updated": "2026-12-12T05:54:58.918810"
 }
