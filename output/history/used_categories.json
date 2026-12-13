@@ -1123,7 +1123,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-12"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-13"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-13"
     }
   ],
-  "last_updated": "2026-12-12T05:54:58.934663"
+  "last_updated": "2026-12-13T04:29:05.558239"
 }
