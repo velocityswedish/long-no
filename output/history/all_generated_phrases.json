@@ -31719,7 +31719,399 @@
       "transliteration": "Si TAhk HØYT, med MENing.",
       "category": "Self Improvement",
       "generated_at": "2026-12-15T10:07:23.229427"
+    },
+    {
+      "english": "I grow by doing one thing now",
+      "norwegian": "Jeg vokser av å gjøre én ting nå,",
+      "transliteration": "JEG VOKSER av å GJØRE EN ting NÅ,",
+      "category": "Growth",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Momentum beats waiting for perfect timing",
+      "norwegian": "Fremdrift slår venting på perfekt timing,",
+      "transliteration": "FREMDRIFT SLÅR VENting på PERFEKT TIMING,",
+      "category": "Growth",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I learn faster when I slow down",
+      "norwegian": "Jeg lærer fortere når jeg senker tempoet,",
+      "transliteration": "JEG LÆRER FORTErE når jeg SEnker TEMpoet,",
+      "category": "Growth",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I track wins, not just mistakes",
+      "norwegian": "Jeg teller gevinster, ikke bare feil,",
+      "transliteration": "JEG TELLER GEvinster, ikke BARE FEIL,",
+      "category": "Growth",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Today I stretch, not overwhelm myself",
+      "norwegian": "I dag strekker jeg meg, ikke overvelder meg selv,",
+      "transliteration": "I DAG STREKKER jeg MEG, ikke OVErVELder meg SELV,",
+      "category": "Growth",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Small steps make big change stick",
+      "norwegian": "Små skritt gjør stor endring varig,",
+      "transliteration": "SMÅ SKRITT gjør STOR enDRING VARIG,",
+      "category": "Growth",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I ask myself, what would help most?",
+      "norwegian": "Jeg spør meg selv, hva ville hjelpe mest?",
+      "transliteration": "JEG SPØR meg SELV, HVA ville HJELPE MEST?",
+      "category": "Growth",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Do you have any halal meals?",
+      "norwegian": "Har dere halal-mat?",
+      "transliteration": "Har deRE halal-MAT?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Is there a vegetarian main here?",
+      "norwegian": "Finnes det en vegetarrett som hovedrett?",
+      "transliteration": "FInnes det en VEGETarrett som HOVEDrett?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I’ll take the seafood, please.",
+      "norwegian": "Jeg tar sjømat, vær så snill.",
+      "transliteration": "JEG tar SJØmat, VÆR så SNILL.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "What time does dinner start?",
+      "norwegian": "Når begynner middag i dag?",
+      "transliteration": "NÅR begynner MIDdag i DAG?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "How big is the portion?",
+      "norwegian": "Hvor stor er porsjonen?",
+      "transliteration": "HVO R stor er PORsjOnen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Can I get sauce on the side?",
+      "norwegian": "Kan jeg få sausen ved siden av, takk?",
+      "transliteration": "Kan JEG få SAUSen ved SIDE n av, takk?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "What’s the wait time for food?",
+      "norwegian": "Hvor lang er ventetiden for maten?",
+      "transliteration": "HVO R lang er VENtetiden for MATen?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I need a doctor for a new problem",
+      "norwegian": "Jeg trenger legehjelp for et nytt problem.",
+      "transliteration": "JEG trenger legehjELP for et NYTT PROBLEM.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Can I get seen without waiting long",
+      "norwegian": "Kan jeg bli sett uten å vente så lenge?",
+      "transliteration": "KAN jeg bli SETT uten å VENTE så LENGE?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I brought my test results",
+      "norwegian": "Jeg har med meg prøvesvarene mine.",
+      "transliteration": "JEG HAR med meg PRØVESVARene mine.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Is this symptom likely viral?",
+      "norwegian": "Kan dette være noe viralt?",
+      "transliteration": "KAN dette vÆRE noe VIralt?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "What are the red flags to watch",
+      "norwegian": "Hvilke faresignaler bør jeg se etter?",
+      "transliteration": "Hvilke FAresignaler bØR jeg SE etTER?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Do I need a vaccination today",
+      "norwegian": "Trenger jeg en vaksine i dag?",
+      "transliteration": "TRENGER jeg en VAKsine i DAG?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "My medicine makes me dizzy",
+      "norwegian": "Medisinen min gjør meg svimmel.",
+      "transliteration": "MEdisinen MIN gjør meg SVIMMEL.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Trust the process, not the hype.",
+      "norwegian": "Stol på prosessen, ikke hypen.",
+      "transliteration": "stol PÅ PROSEsSen, ikke HYPen",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Slow down before you promise anything.",
+      "norwegian": "Senker du farten før du lover noe.",
+      "transliteration": "SENker du FARten før du LOVER NOE",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Choose your battles, keep your joy.",
+      "norwegian": "Velg kampene dine, behold gleden.",
+      "transliteration": "VELG kampene DIne, beHOLD GLEden",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Let your values lead your calendar.",
+      "norwegian": "La verdiene styre kalenderen din.",
+      "transliteration": "la VERdiene STYRe KALenderen DIN",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "You can start over, right now.",
+      "norwegian": "Du kan starte på nytt, akkurat nå.",
+      "transliteration": "du kan STARte på NYTT, akKURat nå",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Be grateful, then take the next step.",
+      "norwegian": "Vær takknemlig, og ta neste steg.",
+      "transliteration": "VÆR takkNEEmlig, og TA NESte STEG",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "If it's meant, it will grow.",
+      "norwegian": "Er det ment, vokser det av seg selv.",
+      "transliteration": "ER det MENT, VOKser det av SEG SELV",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I pause, then I pick my next step.",
+      "norwegian": "Jeg pauser, så velger jeg neste steg.",
+      "transliteration": "Jeg PAUSER, så VELGER jeg NES-te STEG.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I’m allowed to take up space today.",
+      "norwegian": "Jeg har lov til å ta plass i dag.",
+      "transliteration": "Jeg har LOV til å TA plass i DAG.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I do one thing that feels light.",
+      "norwegian": "Jeg gjør én ting som føles lett.",
+      "transliteration": "Jeg GJØR én TING som Fø-LES LETT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I choose the helpful thought, not the worst one.",
+      "norwegian": "Jeg velger den nyttige tanken, ikke den verste.",
+      "transliteration": "Jeg VELGER den NYT-ti-ge TAN-ken, ikke den VER-ste.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I let silence recharge me, briefly.",
+      "norwegian": "Jeg lar stillhet lade meg opp, litt.",
+      "transliteration": "Jeg lar STILL-het LA-de MEG opp, LITT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I thank myself for showing up.",
+      "norwegian": "Jeg takker meg selv for at jeg dukket opp.",
+      "transliteration": "Jeg TAK-ker meg SELV for AT jeg DUK-ket OP P.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I breathe out longer than I breathe in.",
+      "norwegian": "Jeg puster ut lenger enn jeg puster inn.",
+      "transliteration": "Jeg PUSTER UT LEN-ger enn jeg PUSTER INN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "What if I change the rules now?",
+      "norwegian": "Hva om jeg endrer reglene nå?",
+      "transliteration": "VA om JEG ENdrer REg-lene NÅ?",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Brainstorm with a timer, then stop.",
+      "norwegian": "Idémyldr med en timer, så stoppe.",
+      "transliteration": "IDE-mYLDr med EN TImer, SÅ STOPpe",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Say the idea out loud first.",
+      "norwegian": "Si ideen høyt først.",
+      "transliteration": "SI i-DEEN HØYT FØRST",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Trade one assumption for a new one.",
+      "norwegian": "Bytt én antakelse med en ny.",
+      "transliteration": "Bytt ÉN AN-ta-KElse med EN NY",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Make a moodboard from real life today.",
+      "norwegian": "Lag et stemningsbrett av ekte ting i dag.",
+      "transliteration": "LAG et STEM-nings-brett av EK-te TING i DAG",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Turn a problem into a prompt.",
+      "norwegian": "Gjør et problem om til en oppgave.",
+      "transliteration": "GJØR et PROBLEM OM til EN OPpGAve",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Let my mistakes suggest the next move.",
+      "norwegian": "La feilene vise meg neste trekk.",
+      "transliteration": "LA FEi-le-ne VIse meg NES-te TREKK",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "What time is check-out, please?",
+      "norwegian": "Hva tid er utsjekk, vær så snill?",
+      "transliteration": "Hva TID er utsjekk, vær så SNILL?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Is there a minibar in the room?",
+      "norwegian": "Er det minibar på rommet?",
+      "transliteration": "ER det MI minibar på ROMmet?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "How late can I check in tonight?",
+      "norwegian": "Hvor sent kan jeg sjekke inn i kveld?",
+      "transliteration": "HVO r SENT kan jeg SJEkke INN i KVELD?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Do you have rooms for non-smokers?",
+      "norwegian": "Har dere røykfrie rom?",
+      "transliteration": "HAR dere RØYkfrie rom?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Can I book a double bed room?",
+      "norwegian": "Kan jeg bestille et dobbeltrom?",
+      "transliteration": "kan jeg BESTILLE et DOBBELT rom?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Is there a gym or fitness room?",
+      "norwegian": "Finnes det treningsrom eller et treningsstudio?",
+      "transliteration": "FINnes det TREningsrom el ler et TREningsSTUdio?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Do you offer breakfast to go?",
+      "norwegian": "Tilbyr dere frokost som kan tas med?",
+      "transliteration": "TILbyr dere FROkost som kan TAS med?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Can we sit together quietly now?",
+      "norwegian": "Kan vi sitte sammen stille nå,",
+      "transliteration": "Kan vi sitte SAMMEN stil le nå",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I feel safe when you’re home.",
+      "norwegian": "Jeg føler meg trygg når du er hjemme.",
+      "transliteration": "Jei FØler meg TRYGG når du er HJEMme",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Let’s make pancakes for breakfast.",
+      "norwegian": "La oss lage pannekaker til frokost.",
+      "transliteration": "La oss lage PANnekaker til FROkost",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "What do you need right now?",
+      "norwegian": "Hva trenger du akkurat nå,",
+      "transliteration": "Hva TREnger du AKKurat nå",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "I’ll put the keys where they belong.",
+      "norwegian": "Jeg legger nøklene der de hører hjemme.",
+      "transliteration": "Jei LEGger NOKlene der de HØrer HJEMme",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Your mom texts, should we answer?",
+      "norwegian": "Mammaen din sender melding, skal vi svare?",
+      "transliteration": "MAMmaen din SENder MELding, skal vi SVARE",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Let’s take the kids to play outside.",
+      "norwegian": "La oss ta med barna ut og leke.",
+      "transliteration": "La oss ta MED BARna ut og LEKe",
+      "category": "Family & Home",
+      "generated_at": "2026-12-16T05:59:15.186908"
     }
   ],
-  "last_updated": "2026-12-15T10:07:23.229427"
+  "last_updated": "2026-12-16T05:59:15.186908"
 }
