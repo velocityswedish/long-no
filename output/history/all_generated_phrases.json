@@ -32111,7 +32111,399 @@
       "transliteration": "La oss ta MED BARna ut og LEKe",
       "category": "Family & Home",
       "generated_at": "2026-12-16T05:59:15.186908"
+    },
+    {
+      "english": "Ready for the countdown, are you?",
+      "norwegian": "Klar for nedtellingen, er du?",
+      "transliteration": "Klar FOR NED-tell-ingen, er du?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Make a wish, then blow.",
+      "norwegian": "Lag et ønske, så blåser du.",
+      "transliteration": "Lag et ØN-ske, så BLA-sir du.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Who brought the best playlist?",
+      "norwegian": "Hvem tok med den beste spillelista?",
+      "transliteration": "Hvem tok ME D den BES-te SPIL-le-lista?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Let’s do a quick toast to love.",
+      "norwegian": "La oss ta en kort skål for kjærligheten.",
+      "transliteration": "La OSS ta en KORT skål for KJÆR-lig-HE-ten.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I’m starving, what’s for dinner?",
+      "norwegian": "Jeg er kjempe sulten, hva blir det til middag?",
+      "transliteration": "JEG er Kjem-pe SULT-en, hva BLIr det til MID-dag?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Save me a slice of that cake.",
+      "norwegian": "Spar meg én skive av den kaka.",
+      "transliteration": "Spar meg EN SKI-ve av den KA-ka.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Tell me, what’s your party theme?",
+      "norwegian": "Hva er partytemaet ditt, da?",
+      "transliteration": "Hva er PAR-ty-te-MA-et ditt, da?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "How do I get to the library?",
+      "norwegian": "Hvordan kommer jeg til biblioteket?",
+      "transliteration": "HVOrdan KOMMer jeg til BIblioteKet?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Is this stop for the airport bus?",
+      "norwegian": "Er dette stoppet for flybussen?",
+      "transliteration": "ER dette STOPPet for FLYbussen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Which way to the train station entrance?",
+      "norwegian": "Hvor er inngangen til togstasjonen?",
+      "transliteration": "Hvor er INngangen til TOgstasjonen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "What street is the school on?",
+      "norwegian": "Hvilken gate ligger skolen på?",
+      "transliteration": "VILken GATE ligger SKOlen på?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Can you tell me where this street ends?",
+      "norwegian": "Hvor slutter denne veien?",
+      "transliteration": "Hvor slutter DENne VEien?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Do I go under the tunnel here?",
+      "norwegian": "Skal jeg gå under tunnelen her?",
+      "transliteration": "SKAL jeg GÅ unDER TUNnelen her?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Is there a turnoff for the university?",
+      "norwegian": "Finnes det en avkjøring til universitetet?",
+      "transliteration": "FINnes det en avKJØring til UNIversitetet?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I agree, and here s why.",
+      "norwegian": "Jeg er enig, og grunnen er denne.",
+      "transliteration": "jeg ER enig, og GRUNnen er den-ne",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Yes, but we should consider alternatives.",
+      "norwegian": "Ja, men vi bør se på alternativer.",
+      "transliteration": "ja, men vi BØR se pa al-TER-na-ti-ver",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I hear you, and I still doubt it.",
+      "norwegian": "Jeg hører deg, men jeg tviler fortsatt.",
+      "transliteration": "jeg HØR-er deg, men jeg TI-ler FOR-tsatt",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "That s close, but not quite.",
+      "norwegian": "Det er ganske nær, men ikke helt.",
+      "transliteration": "det er GAM-me nær, men ikke HELT",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I mostly agree, but the wording matters.",
+      "norwegian": "Jeg er stort sett enig, men formuleringen betyr mye.",
+      "transliteration": "jeg er stort SETT en-ig, men for-mu-LER-ingen BETY-r mye",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "No, I think you re overreaching.",
+      "norwegian": "Nei, jeg tror du trekker det for langt.",
+      "transliteration": "nei, jeg TROR du TRek-ker det for LANGT",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I agree, and let s keep it simple.",
+      "norwegian": "Jeg er enig, la oss holde det enkelt.",
+      "transliteration": "jeg er en-ig, la oss HOL-de det ENK-elt",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I ask, what excites me today?",
+      "norwegian": "Jeg spør, hva som faktisk begeistrer meg i dag.",
+      "transliteration": "Jeg SPØR, hva som FAKTISK begeistrer meg i DAG.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I turn one worry into curiosity.",
+      "norwegian": "Jeg gjør én bekymring om til nysgjerrighet.",
+      "transliteration": "Jeg GJØR en BEKYMRING OM til NYSJERRIGHET.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I keep a tiny idea stash.",
+      "norwegian": "Jeg samler små idéer i en egen boks.",
+      "transliteration": "Jeg SAMLER små IDEer i en EGEN boks.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "A stoplight pause sparks a new angle.",
+      "norwegian": "Ved et rødt lys får jeg nye vinkler.",
+      "transliteration": "Ved et RØDT LYS får jeg NYE VINKLER.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I let my phone rest, then think.",
+      "norwegian": "Jeg legger fra meg mobilen, og tenker.",
+      "transliteration": "Jeg LEGGER fra meg MO-bilen, og TENKER.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Tonight, I write one helpful thing.",
+      "norwegian": "I kveld skriver jeg én nyttig setning.",
+      "transliteration": "I KVELD SKRIVER jeg EN NYTTIG SETNING.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I save inspiration from overheard conversations.",
+      "norwegian": "Jeg plukker inspirasjon fra samtaler jeg hører.",
+      "transliteration": "Jeg PLUKKER inspirasjon fra SAMTALER jeg HØRER.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I let myself unclench, right now.",
+      "norwegian": "Jeg lar meg slappe av i kroppen, akkurat nå.",
+      "transliteration": "Jeg lar meg slappe AV i KROPpen, IKkeS-akk nå.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I return to my breath, calmly.",
+      "norwegian": "Jeg vender tilbake til pusten min, rolig.",
+      "transliteration": "Jeg VENDer tilBAKE til PUSTen MIN, ROlig.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Peace starts with one honest breath.",
+      "norwegian": "Freden starter med ett ærlig pust.",
+      "transliteration": "FREden STARter med ett Erlig PUST.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I stop scrolling, I choose stillness.",
+      "norwegian": "Jeg slutter å scrolle, jeg velger stillhet.",
+      "transliteration": "Jeg SLUTter å SCROLle, jeg VELger STILLhet.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "This feeling is information, not danger.",
+      "norwegian": "Denne følelsen er informasjon, ikke fare.",
+      "transliteration": "DENne FØLElsen er INforMASjon, ikke FAre.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I can pause the spiral, gently.",
+      "norwegian": "Jeg kan stoppe tankespiralen, varsomt.",
+      "transliteration": "Jeg kan STOPpe TANkeSPIra len, VARsomt.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I choose warm attention over harsh thoughts.",
+      "norwegian": "Jeg velger varm oppmerksomhet fremfor harde tanker.",
+      "transliteration": "Jeg VELger varm OPPreksomhet FRAMfor HARde TANker.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Success is showing up again tomorrow.",
+      "norwegian": "Suksess er å møte opp igjen i morgen.",
+      "transliteration": "Suksess er å MØTE opp IGJEN i I MORGEN.",
+      "category": "Success",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Your future self says thank you.",
+      "norwegian": "Din framtidige jeg sier takk.",
+      "transliteration": "Din FRAMTIDIGE jeg sier TAKK.",
+      "category": "Success",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Celebrate wins, then do the next thing.",
+      "norwegian": "Feir seire, og gjør den neste tingen.",
+      "transliteration": "FEIR seire, OG gjør den NES TE tingen.",
+      "category": "Success",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Send the message, even if short.",
+      "norwegian": "Send meldingen, selv om den er kort.",
+      "transliteration": "SEND MELDINGEN, SELV om den er KORT.",
+      "category": "Success",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Make a plan, then break it down.",
+      "norwegian": "Lag en plan, og del den opp.",
+      "transliteration": "LAG en PLAN, OG DEL den opp.",
+      "category": "Success",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Success happens during the boring middle.",
+      "norwegian": "Suksess skjer i den kjedelige midten.",
+      "transliteration": "Suksess SKJER i den KJEDELIGE MIDTEN.",
+      "category": "Success",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Ask why this matters, then start.",
+      "norwegian": "Spør hvorfor dette betyr noe, og start.",
+      "transliteration": "Spør HVORFOR dette BETYR noe, OG START.",
+      "category": "Success",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Can I walk you to your place?",
+      "norwegian": "Kan jeg gå deg til stedet ditt?",
+      "transliteration": "Kan jEG gå deG til stEDet ditt?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Your voice makes me slow down.",
+      "norwegian": "Stemmen din får meg til å roe ned.",
+      "transliteration": "STEMmen din får meg til å ROE ned.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Let’s talk about something real tonight.",
+      "norwegian": "La oss snakke om noe ekte i kveld.",
+      "transliteration": "La oss SNakKe om noe Ekte i KVell.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "I miss you already, honestly.",
+      "norwegian": "Jeg savner deg allerede, ærlig talt.",
+      "transliteration": "JEG SAVner deG alleReDE, Ærlig tAlt.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "What’s your dream vacation, then?",
+      "norwegian": "Hva er drømmeferien din, da?",
+      "transliteration": "Hva er DRØmmeFEriEn din, da?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "You make ordinary days feel special.",
+      "norwegian": "Du gjør vanlige dager litt spesielle.",
+      "transliteration": "Du GJØr VAniG diGer litt spESielle.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Give me your best coffee recommendation.",
+      "norwegian": "Gi meg din beste kaffe-anbefaling.",
+      "transliteration": "GI meg din BESTE KAffe anbeFALing.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Softer start, same goal today.",
+      "norwegian": "Myk start, samme mål i dag.",
+      "transliteration": "MOK start, SAMME mål i DAG.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Take a 60-second reset break.",
+      "norwegian": "Ta en 60-sekunders pause for å nullstille.",
+      "transliteration": "TA en SEKSti-SEKUNDers PAUse for Å nullSTILLE.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Your pace should feel sustainable.",
+      "norwegian": "Farten din bør kjennes bærekraftig.",
+      "transliteration": "FA rten DIN bør KJENNES bæreKRAFTig.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Let one thing finish fully.",
+      "norwegian": "La én ting bli helt ferdig.",
+      "transliteration": "LA EN TING bli HELT ferDIG.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Rest before you feel desperate.",
+      "norwegian": "Hvil før du blir helt desperat.",
+      "transliteration": "HVI L før du BLI r HELT deSPErAT.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Alternate focus and breath, gently.",
+      "norwegian": "Veksle mellom fokus og pust, rolig.",
+      "transliteration": "VEKSle MEL lom foKUS og PUST, ROlig.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T21:06:46.229061"
+    },
+    {
+      "english": "Keep your shoulders loose, always.",
+      "norwegian": "Hold skuldrene myke og lave.",
+      "transliteration": "HOLD SKULD rene MYEke og LAve.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T21:06:46.229061"
     }
   ],
-  "last_updated": "2026-12-16T05:59:15.186908"
+  "last_updated": "2026-12-16T21:06:46.229061"
 }
