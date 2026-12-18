@@ -1315,7 +1315,39 @@
     {
       "category": "Confidence",
       "date": "2026-12-17"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-18"
     }
   ],
-  "last_updated": "2026-12-17T17:57:42.795518"
+  "last_updated": "2026-12-18T17:45:33.568828"
 }
