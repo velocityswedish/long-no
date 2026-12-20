@@ -1411,7 +1411,39 @@
     {
       "category": "Self Improvement",
       "date": "2026-12-19"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-20"
     }
   ],
-  "last_updated": "2026-12-19T17:07:58.097823"
+  "last_updated": "2026-12-20T17:22:43.766939"
 }

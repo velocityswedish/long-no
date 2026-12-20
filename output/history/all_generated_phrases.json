@@ -34071,7 +34071,399 @@
       "transliteration": "FÅ ett ROM til å FØles innBYDende.",
       "category": "Self Improvement",
       "generated_at": "2026-12-19T17:07:58.079547"
+    },
+    {
+      "english": "Call 113, possible stroke now",
+      "norwegian": "Ring 113, dette kan være hjerneslag nå",
+      "transliteration": "Ring 113, dette kan være HIERNESLAG nå",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Are you choking on food",
+      "norwegian": "Kveles du av mat akkurat nå",
+      "transliteration": "KVELER du av MAT akKURAT nå",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Do you feel severe shortness of breath",
+      "norwegian": "Har du veldig tung pust akkurat nå",
+      "transliteration": "Har du VELdig TUNG pust akKURAT nå",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Take slow breaths, don’t panic",
+      "norwegian": "Pust rolig, ikke få panikk",
+      "transliteration": "PUST rolig, ikke få PANIKK",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Use the EpiPen right now if you have one",
+      "norwegian": "Bruk EpiPen umiddelbart hvis du har den",
+      "transliteration": "BRUK EpiPen UMIDdelbart hvis du HAR den",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Is your throat closing or swelling",
+      "norwegian": "Føles det som om halsen lukker seg",
+      "transliteration": "FØLES det som om HALsen LUKker seg",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Have you taken extra medicine today",
+      "norwegian": "Har du tatt mer medisin enn du skulle i dag",
+      "transliteration": "Har du TATT mer MEdi sin enn du skulle i DAG",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Hello, I’m looking forward to meeting you.",
+      "norwegian": "Hei, jeg gleder meg til å møte deg.",
+      "transliteration": "Hei, jeg GLEder meg til å MØte deg.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Hi! What’s your plan for today?",
+      "norwegian": "Hei! Hva er planen din for i dag?",
+      "transliteration": "Hei! Hva er PLAnen DIN for i DAG?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Excuse me, can I introduce myself?",
+      "norwegian": "Unnskyld meg, kan jeg presentere meg?",
+      "transliteration": "UnnskYld meg, kan jeg preSENtere meg?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Thanks for saying hi, really appreciate it.",
+      "norwegian": "Takk for at du sa hei, jeg setter pris på det.",
+      "transliteration": "Takk for at du SA hei, jeg SETter pris på det.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Are you enjoying the walk around here?",
+      "norwegian": "Trives du med en tur rundt her?",
+      "transliteration": "TRIves du med en TUR rundt HER?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "That’s a nice accent, how did you learn?",
+      "norwegian": "Det var en hyggelig aksent, hvordan lærte du norsk?",
+      "transliteration": "Det var en HYGgelig AKSENT, hvordan LÆrte du NORsk?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Do you mind if we talk a bit?",
+      "norwegian": "Har du noe imot at vi prater litt?",
+      "transliteration": "Har du NOE imot at vi PRAt-er LITT?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "What’s the quickest thing today?",
+      "norwegian": "Hva er den raskeste retten i dag?",
+      "transliteration": "Hva er DEN RASKESTE ret-ten i DAG?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Can I get it without onions?",
+      "norwegian": "Kan jeg få den uten løk?",
+      "transliteration": "Kan jeg få DEN Uten løk?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Do you have vegetarian meals tonight?",
+      "norwegian": "Har dere vegetarretter i kveld?",
+      "transliteration": "Har dere VE-ge-tarret-ter i KVELD?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Is the meat pork or beef?",
+      "norwegian": "Er kjøttet svin eller storfe?",
+      "transliteration": "Er KJØt-tet SVIN eller S TOR-fe?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Can I switch to fries?",
+      "norwegian": "Kan jeg bytte til pommes frites?",
+      "transliteration": "Kan jeg BYtte til POMmes frites?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Do you have low-carb options?",
+      "norwegian": "Har dere lavkarbo-alternativer?",
+      "transliteration": "Har dere lav-KAR-bo al-ter-na-ti-ver?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Is there a vegetarian appetizer?",
+      "norwegian": "Finnes det en vegetarisk forrett?",
+      "transliteration": "FIN-nes det en VE-ge-ta-risk for-RET T?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "You’re home, I’m smiling already.",
+      "norwegian": "Du er hjemme, jeg smiler allerede.",
+      "transliteration": "Du eR hjemme, jeG smiLER aLLe-rede.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Want to share the first bite?",
+      "norwegian": "Vil du dele den første biten?",
+      "transliteration": "ViL du de-le den første bi-ten?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I’ll tidy the kitchen, you rest.",
+      "norwegian": "Jeg rydder kjøkkenet, du hviler.",
+      "transliteration": "JeG ryd-der KJøKke-net, du Hvi-ler.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Let’s make Sunday lunch together.",
+      "norwegian": "La oss lage søndagsmiddag sammen.",
+      "transliteration": "La oSs la-ge Søn-dags-mid-dag SAM-men.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Shoes off, we’re getting cozy.",
+      "norwegian": "Sko av, nå blir vi koselige.",
+      "transliteration": "Sko aV, nå biR vi KO-si-e-le.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Did everyone eat enough today?",
+      "norwegian": "Spiste alle nok i dag?",
+      "transliteration": "SPIS-te al-le nok i DAG?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I’m grateful you called, so kind.",
+      "norwegian": "Jeg er takknemlig for at du ringte, så snilt.",
+      "transliteration": "JeG er TAKK-ne-mig for at du RIN-gte, så SNiLT.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I need an appointment today, please.",
+      "norwegian": "Jeg trenger en time i dag, vær så snill.",
+      "transliteration": "JeG trenger en TIME i DAG, vær så SNILL.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Where is the nearest emergency room?",
+      "norwegian": "Hvor ligger nærmeste legevakt?",
+      "transliteration": "Hvor LIGGEr NÆRMESTE LEGEVAKT?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Can I talk to a nurse first?",
+      "norwegian": "Kan jeg snakke med en sykepleier først?",
+      "transliteration": "Kan jeg SNakKE med en SYKEpleier FØrst?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I have a fever and chills.",
+      "norwegian": "Jeg har feber og frysninger.",
+      "transliteration": "JeG har FEber og FRYSninger.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "My throat hurts when I swallow.",
+      "norwegian": "Det gjør vondt å svelge, i halsen.",
+      "transliteration": "Det Gjør VONt å SVELGE, i HALsen.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Can you check my ears for infection?",
+      "norwegian": "Kan dere undersøke ørene mine for infeksjon?",
+      "transliteration": "Kan dere UNdersøKE ØREne mine for inFekSjon?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I need advice for my cough.",
+      "norwegian": "Jeg trenger råd om hosten min.",
+      "transliteration": "JeG trenger RÅd om HOSTen min.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Could I get a late checkout?",
+      "norwegian": "Kan jeg få sen utsjekking?",
+      "transliteration": "Kan jeg få SEN utsjekking?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "What floor is my room on?",
+      "norwegian": "Hvilken etasje ligger rommet mitt?",
+      "transliteration": "Hvilken E.TA.sje ligger ROMmet mitt?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Do you have elevators, please?",
+      "norwegian": "Har dere heis, vær så snill?",
+      "transliteration": "Har DERE HEIS, vær så SNILL?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Do you provide extra towels?",
+      "norwegian": "Kan jeg få ekstra håndklær?",
+      "transliteration": "Kan jeg få EKSTRA HÅNDklær?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Where can I do laundry?",
+      "norwegian": "Hvor kan jeg vaske klær?",
+      "transliteration": "Hvor kan jeg VASke KLenr?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Is there an iron and ironing board?",
+      "norwegian": "Har dere strykejern og strykebrett?",
+      "transliteration": "Har DERE STRYKEjern og STRYkeBrett?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "How do I use the room key?",
+      "norwegian": "Hvordan bruker jeg nøkkelkortet?",
+      "transliteration": "HURdan BRUKer jeg NØkkelkortet?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I’d love to kiss you, honestly.",
+      "norwegian": "Jeg vil så gjerne kysse deg, ærlig talt.",
+      "transliteration": "JEG vil SÅ gjerne KYSse deg, ÆRLIG talt.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Can I get your number, please?",
+      "norwegian": "Kan jeg få nummeret ditt, vær så snill?",
+      "transliteration": "KAN jeg FÅ NUMmeret DITT, VÆR så SNILL?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "You make me feel brave.",
+      "norwegian": "Du får meg til å føle meg modig.",
+      "transliteration": "DU får MEG til å FØle meg MODIG.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Let’s go somewhere quiet, just us.",
+      "norwegian": "La oss dra et sted som er stille, bare vi to.",
+      "transliteration": "LA OSS dra ET STEd som er STILLe, bare VI TO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "What are you like when you’re relaxed?",
+      "norwegian": "Hvordan er du når du slapper av?",
+      "transliteration": "HÅ hvordan er DU når du SLAPPER AV?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Your laugh is my favorite sound.",
+      "norwegian": "Latteren din er den beste lyden jeg har.",
+      "transliteration": "LATteren DIN er den BESte lyden JEG har.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I’m free after seven, are you?",
+      "norwegian": "Jeg er fri etter sju, er du?",
+      "transliteration": "JEG er FRI etTER sju, ER DU?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I think you’re spot on, though",
+      "norwegian": "Jeg synes du har helt rett, skjønt",
+      "transliteration": "Jeg SYNES du HAR helt RETT, SKJØNT",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I agree, but let's adjust the plan",
+      "norwegian": "Jeg er enig, men vi bør justere planen",
+      "transliteration": "Jeg E R ENIG, men vi BØR JUStER E planen",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "That’s not convincing me at all",
+      "norwegian": "Det overbeviser meg ikke i det hele tatt",
+      "transliteration": "Det OVERBEVISER meg ikke i DET hele TATT",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I hear you, and I’m still unsure",
+      "norwegian": "Jeg skjønner poenget, men jeg er fortsatt usikker",
+      "transliteration": "Jeg SKJØNNER POENGET, men jeg er FORTSt ATT USIKKER",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Good point, I just see it differently",
+      "norwegian": "Det er et godt poeng, men jeg ser det annerledes",
+      "transliteration": "Det er et GODT poeng, men jeg SER det ANNERledes",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I mostly agree, especially with your timing",
+      "norwegian": "Jeg er ganske enig, særlig når det gjelder tidspunktet",
+      "transliteration": "Jeg er GANSKE ENIG, SÆRLIG når det GJELDER TIDSPUNKTET",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "I’m not convinced, the numbers don’t fit",
+      "norwegian": "Jeg er ikke overbevist, tallene stemmer ikke",
+      "transliteration": "Jeg er IKKE OVERBEVIST, TALlene STEMmer ikke",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T17:22:43.745807"
     }
   ],
-  "last_updated": "2026-12-19T17:07:58.079547"
+  "last_updated": "2026-12-20T17:22:43.745807"
 }
