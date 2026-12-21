@@ -34463,7 +34463,399 @@
       "transliteration": "Jeg er IKKE OVERBEVIST, TALlene STEMmer ikke",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-20T17:22:43.745807"
+    },
+    {
+      "english": "Today I move my body gently.",
+      "norwegian": "I dag beveger jeg kroppen min rolig.",
+      "transliteration": "I DAG BEVE-går jeg KROP-pen min RO-lig.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I drink some water, then smile.",
+      "norwegian": "Jeg drikker litt vann, så smiler jeg.",
+      "transliteration": "Jeg DRIK-ker litt VANN, så SMII-ler jeg.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I let a compliment land safely.",
+      "norwegian": "Jeg lar et kompliment lande trygt.",
+      "transliteration": "Jeg lar et KOM-pli-ment LAN-de trygt.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I do the next right thing.",
+      "norwegian": "Jeg gjør det neste riktige.",
+      "transliteration": "Jeg GJØR det NES-te RIK-ti-ge.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I notice beauty, even in small places.",
+      "norwegian": "Jeg legger merke til skjønnhet, selv i små steder.",
+      "transliteration": "Jeg LEG-ger MER-ke til SKJØN-het, SEV i små STE-der.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I speak up in a kind way.",
+      "norwegian": "Jeg sier ifra på en vennlig måte.",
+      "transliteration": "Jeg sier I-FRA på en VENN-lig MÅ-te.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I protect my energy by pausing.",
+      "norwegian": "Jeg beskytter energien min med pauser.",
+      "transliteration": "Jeg BES-kyt-ter ENER-gi-en min med PAU-ser.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "How do I reach this address?",
+      "norwegian": "Hvordan finner jeg denne adressen?",
+      "transliteration": "Hvordan FINNER jeg DENNE adressen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Is there a pedestrian crossing ahead?",
+      "norwegian": "Er det gangfelt her litt lenger fremme?",
+      "transliteration": "Er det GANGfelt her litt LENGer fremme?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "What exit should I take here?",
+      "norwegian": "Hvilken avkjørsel skal jeg ta her?",
+      "transliteration": "HVILken AVJØRsel skal jeg TA her?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Which way is the river, please?",
+      "norwegian": "Hvilken vei går jeg mot elva?",
+      "transliteration": "Hvilken VEI går jeg MOT elva?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Can you tell me about the tram?",
+      "norwegian": "Går det trikk herfra, og hvor?",
+      "transliteration": "Går det TRIKk herfra, og hvor?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Is the street one-way here?",
+      "norwegian": "Er denne gaten ensrettet?",
+      "transliteration": "Er DENne gaTEN ENSrettet?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Where is the main entrance?",
+      "norwegian": "Hvor er hovedinngangen?",
+      "transliteration": "Hvor er HOVEDinngangen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I write while the idea is hot.",
+      "norwegian": "Jeg skriver mens ideen er varm.",
+      "transliteration": "Jeg SKRIVER mens IDEen er VARM.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "One photo, one sentence, then go.",
+      "norwegian": "Ett bilde, en setning, og så går jeg.",
+      "transliteration": "Ett BILDE, en SETning, og så GÅR jeg.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I steal focus from a tidy desk.",
+      "norwegian": "Jeg stjeler fokus fra et ryddig skrivebord.",
+      "transliteration": "Jeg STEALer FOKUS fra et RYDdig SKRIVEbord.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I ask, what would I notice next?",
+      "norwegian": "Jeg spør, hva ville jeg lagt merke til nå?",
+      "transliteration": "Jeg SPØR, hva VI-le jeg LAGT merke til NÅ?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I turn noise into a melody draft.",
+      "norwegian": "Jeg gjør støy om til en melodiskisse.",
+      "transliteration": "Jeg GJØR STØY om til en MELOdiskisse.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I let my hands start before my mind.",
+      "norwegian": "Jeg lar hendene starte før hodet.",
+      "transliteration": "Jeg lar HENdene STARte før HOdet.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "A weird headline can guide my day.",
+      "norwegian": "En rar overskrift kan styre dagen min.",
+      "transliteration": "En RAR overSKRIFT kan S T Yre DAGEN min.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Pause, breathe, then decide wisely.",
+      "norwegian": "Stopp opp, pust rolig, og bestem deg klokt.",
+      "transliteration": "STOPP op pUst rolig, og bestem deG KLokt",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Be kind, even under pressure.",
+      "norwegian": "Vær snill, selv når du har det travelt.",
+      "transliteration": "VÆR SNILL, SELV når du HAR det TRAVElT",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Choose growth over comfort today.",
+      "norwegian": "Velg vekst framfor komfort i dag.",
+      "transliteration": "VELG vekst FRAMfor KOMfort i dag",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Know your limits, then respect them.",
+      "norwegian": "Kjenn grensene dine, og respekter dem.",
+      "transliteration": "KJENN GRENsene diNe, og RESpekter dem",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Slow honesty beats fast excuses.",
+      "norwegian": "Saklig ærlighet slår raske unnskyldninger.",
+      "transliteration": "SAKlig ERLiGhet slår RAke unnskyldninger",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "If you’re wrong, say it quickly.",
+      "norwegian": "Hvis du tar feil, si det raskt.",
+      "transliteration": "HVIS du tar FEIL, si det RASKT",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Learn from patterns, not one moment.",
+      "norwegian": "Lær av mønstre, ikke av ett øyeblikk.",
+      "transliteration": "LÆR av MØNstre, IKKE av ett ØyeBlikk",
+      "category": "Wisdom",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I soften my jaw, right now.",
+      "norwegian": "Jeg myker opp kjeven nå.",
+      "transliteration": "je_M myker OPp KJEven NÅ",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Let me be imperfect, and safe.",
+      "norwegian": "La meg være uperfekt, og trygg.",
+      "transliteration": "la MEg VÆre uPERfekt, og TRYGG",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I look for ease in small things.",
+      "norwegian": "Jeg leter etter letthet i små ting.",
+      "transliteration": "jeG LEter ETter LETtheT i SMÅ TING",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I give my mind permission to rest.",
+      "norwegian": "Jeg gir tankene mine lov til å hvile.",
+      "transliteration": "jeG GIR TANkene miNE LØV til o̊ HviLE",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "What if I choose calm, just once?",
+      "norwegian": "Hva om jeg velger ro, bare én gang?",
+      "transliteration": "hva OM jeG VELger RO, baRe EN gang",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I name the feeling, without fighting.",
+      "norwegian": "Jeg sier navnet på følelsen, uten å slåss.",
+      "transliteration": "jeG SIr NAVnet på FØlelsen, uten å SLÅss",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "My shoulders can rest, even today.",
+      "norwegian": "Skuldrene mine kan hvile, selv i dag.",
+      "transliteration": "SKULdrEne MIne kan HviLE, SELV i DAG",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I’ll brainstorm while walking, no phone.",
+      "norwegian": "Jeg brainstormer mens jeg går, uten telefon.",
+      "transliteration": "ya BRAIN-storm-er mens jeg GO, U TEN TE-le-FON.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Let’s turn one object into ten ideas.",
+      "norwegian": "La oss gjøre ett objekt om til ti ideer.",
+      "transliteration": "la oss GJO-re ENt OB-jekt OM til TI I-de-er.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I’ll change the audience, then rewrite.",
+      "norwegian": "Jeg endrer publikum, så skriver jeg om.",
+      "transliteration": "jeg EN-drer PU-bli-kum, SÅ SKRI-ver jeg OM.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "What if it feels like a song?",
+      "norwegian": "Hva om det skulle føles som en sang?",
+      "transliteration": "VA om DET skulle FØ-les som en SANG?",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I’ll steal from nature, not from trends.",
+      "norwegian": "Jeg henter inspirasjon fra naturen, ikke trender.",
+      "transliteration": "jeg HEN-ter in-spi-RA-sjon fra NA-tu-ren, IK-ke TREN-der.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I’ll pick one constraint and go all in.",
+      "norwegian": "Jeg velger én begrensning, og går all in.",
+      "transliteration": "jeg VEL-ger EN be-GREN-sning, og GAR all IN.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I’ll draw it messy, then label the goal.",
+      "norwegian": "Jeg tegner det rotete, så merker jeg målet.",
+      "transliteration": "jeg TEG-ner DET ro-TE-te, SÅ MER-ker jeg MÅ-let.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Celebrate small steps, not just big wins",
+      "norwegian": "Feir små steg, ikke bare store seire",
+      "transliteration": "FEIR små STEG, ikke bare STORE SEIRER",
+      "category": "Success",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Keep promises to yourself today",
+      "norwegian": "Hold løftene du gir deg selv i dag",
+      "transliteration": "HOLD løftene du GIR deg SELV i DAG",
+      "category": "Success",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Make the hardest thing next",
+      "norwegian": "Gjør det vanskeligste først, eller neste",
+      "transliteration": "GJØR det VANSKELIGSTE først, eller NESTE",
+      "category": "Success",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Turn stress into a single next action",
+      "norwegian": "Gjør stress om til ett neste steg",
+      "transliteration": "GJØR STRESS om til ETT neste STEG",
+      "category": "Success",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Say what you mean, then do it",
+      "norwegian": "Si det du mener, og gjør det",
+      "transliteration": "SI det du MEINER, og GJØR det",
+      "category": "Success",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Ask, then test your idea today",
+      "norwegian": "Spør først, og test ideen din i dag",
+      "transliteration": "SPØR først, og TEST ideen din i DAG",
+      "category": "Success",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Finish one thing, then breathe",
+      "norwegian": "Fullfør én ting, og pust rolig etterpå",
+      "transliteration": "FULLFØR EN ting, og PUST rolig ETTERPÅ",
+      "category": "Success",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I grow by getting comfortable with discomfort",
+      "norwegian": "Jeg vokser av å bli komfortabel med ubehag",
+      "transliteration": "Jeg VOKSER av å bli KOMFORTabel med UBEHAG",
+      "category": "Growth",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I learn through quick feedback loops",
+      "norwegian": "Jeg lærer gjennom raske tilbakemeldingssløyfer",
+      "transliteration": "Jeg LÆRER gjenOM RASke tilbakemeldingsSLØYfer",
+      "category": "Growth",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Today, I build habits that fit",
+      "norwegian": "I dag bygger jeg vaner som passer",
+      "transliteration": "I DAG B Y gger jeg VANER som PASSER",
+      "category": "Growth",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I make growth visible, not theoretical",
+      "norwegian": "Jeg gjør vekst synlig, ikke bare teori",
+      "transliteration": "Jeg GJØR VEKST synlig, ikke BARE TEORI",
+      "category": "Growth",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "Small wins, big energy for tomorrow",
+      "norwegian": "Små seire gir stor energi til i morgen",
+      "transliteration": "SMÅ seire GIR stor ENERgi til I MORgen",
+      "category": "Growth",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I adjust my plan, not my worth",
+      "norwegian": "Jeg justerer planen, ikke verdien min",
+      "transliteration": "Jeg JUSterer PLANen, ikke VERDien min",
+      "category": "Growth",
+      "generated_at": "2026-12-21T21:06:08.309994"
+    },
+    {
+      "english": "I stop waiting and start iterating",
+      "norwegian": "Jeg slutter å vente, og begynner å iterere",
+      "transliteration": "Jeg SLUTTER å VENTE, og BEGYNNer å iteRERE",
+      "category": "Growth",
+      "generated_at": "2026-12-21T21:06:08.309994"
     }
   ],
-  "last_updated": "2026-12-20T17:22:43.745807"
+  "last_updated": "2026-12-21T21:06:08.309994"
 }
