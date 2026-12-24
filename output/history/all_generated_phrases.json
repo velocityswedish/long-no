@@ -35639,7 +35639,399 @@
       "transliteration": "Jeg FøLer meg roLIGere ETter at vi SNakket SAMMEN",
       "category": "Kindness",
       "generated_at": "2026-12-23T19:01:47.980190"
+    },
+    {
+      "english": "I’m grateful for your steady encouragement",
+      "norwegian": "Jeg er takknemlig for den jevne oppmuntringen din.",
+      "transliteration": "JEG er TAKKNEMLIG for den JE VNE oppmuntringen din.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Thanks for listening without rushing me",
+      "norwegian": "Takk for at du lyttet uten å haste meg.",
+      "transliteration": "TAKK for at du LYTTET uten å HASTE MEG.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Your patience today saved me a lot",
+      "norwegian": "Tålmodigheten din i dag reddet meg mye.",
+      "transliteration": "TÅLMODIGHETEN din I DAG reddet meg mye.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Thanks for noticing what I needed",
+      "norwegian": "Takk for at du så hva jeg trengte.",
+      "transliteration": "TAKK for at du SÅ hva JEG TRENGTE.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I appreciate you checking in with me",
+      "norwegian": "Jeg setter pris på at du tar kontakt og sjekker inn.",
+      "transliteration": "JEG SETTER PRIS på at du TAR KONTAKT og SJEKKER INN.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Thank you for covering my worries",
+      "norwegian": "Takk for at du tok deg av bekymringene mine.",
+      "transliteration": "TAKK for at du TOK deg AV bekymringene mine.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I’m thankful you kept it honest with me",
+      "norwegian": "Jeg er takknemlig for at du var ærlig med meg.",
+      "transliteration": "JEG er TAKKNEMLIG for at du VAR ÆRLIG med meg.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I feel grateful, and I mean it.",
+      "norwegian": "Jeg kjenner en ekte takknemlighet nå.",
+      "transliteration": "jeg KJENner en EKTE TAKKNemlighet NA",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I feel relieved, like a knot loosens.",
+      "norwegian": "Jeg kjenner meg lettet, som en knute slipper.",
+      "transliteration": "jeg KJENner meg LETtet, som en KNUTE SLIPPer",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "My patience is thin, so I pause.",
+      "norwegian": "Tålmodigheten min er tynn, så jeg stopper opp.",
+      "transliteration": "TÅLmoDIGHeten MIN er TYNn, så jeg STOPper OPp",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I’m feeling hopeful, but softly guarded.",
+      "norwegian": "Jeg har et håp, men jeg er litt på vakt.",
+      "transliteration": "jeg HAR et HÅp, men jeg er LITT på VAKT",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I feel defensive, but I can soften.",
+      "norwegian": "Jeg blir lett defensiv, men jeg kan roe meg.",
+      "transliteration": "jeg BLIR LETT deFENsiv, men jeg kan ROE meg",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I feel inspired, like something clicks.",
+      "norwegian": "Jeg føler meg inspirert, det klikker i meg.",
+      "transliteration": "jeg FØLer meg inSPIRert, det KLIKKer i meg",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Right now, I feel calmer inside.",
+      "norwegian": "Akkurat nå kjennes det roligere inni meg.",
+      "transliteration": "AKKurat nå KJENnes det ROligere INni meg",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Do you match online prices?",
+      "norwegian": "Kan dere matche nettpriser?",
+      "transliteration": "Kan dere MAtche nettpriser?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "What’s the price per kilo?",
+      "norwegian": "Hva koster det per kilo?",
+      "transliteration": "VHa KOSTer det per KIlo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Can I see the receipt details?",
+      "norwegian": "Kan jeg få se kvitteringsdetaljene?",
+      "transliteration": "Kan jeg FÅ se KVITteringsdetaljene?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Is delivery included in the price?",
+      "norwegian": "Er levering inkludert i prisen?",
+      "transliteration": "Er LEVing inkludert i PRIsen?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Do you charge for packaging?",
+      "norwegian": "Tar dere betalt for emballasje?",
+      "transliteration": "Tar dere BEtalt for emBALLasje?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Can I pay by invoice later?",
+      "norwegian": "Kan jeg betale med faktura senere?",
+      "transliteration": "Kan jeg BEtale med fakTURA SEner?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "How much is shipping to my home?",
+      "norwegian": "Hvor mye koster frakt til meg?",
+      "transliteration": "HVO R mye KOSTer frakt til meg?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "That sunset is gorgeous today",
+      "norwegian": "Den solnedgangen er helt nydelig i dag",
+      "transliteration": "DEN sol-NED-gangen er HELT nye-delig i dag",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Is the sky turning pink soon?",
+      "norwegian": "Skyr himmelen seg rosa snart?",
+      "transliteration": "SKYR himmelen seg ro-SA snart",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Morning air feels clear and sharp",
+      "norwegian": "Morgenluften kjennes skarp og klar",
+      "transliteration": "MOR-gen-luf-ten kjen-nes SKARP og KLAR",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I think the sun is peeking through",
+      "norwegian": "Jeg tror solen titter frem bak skyene",
+      "transliteration": "Jeg TROR so-len TIT-ter FREM bak SKY-ene",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Do you need sunscreen today?",
+      "norwegian": "Trenger du solkrem i dag?",
+      "transliteration": "TRENG-er du SOL-krem i dag",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "It s not that warm, though",
+      "norwegian": "Det er ikke så varmt, da",
+      "transliteration": "DET er ikke SÅ VARMT, da",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Are the streets still wet this morning?",
+      "norwegian": "Er gatene fortsatt våte i dag tidlig?",
+      "transliteration": "er GA-te-ne FORT-satt VÅ-te i dag TID-lig",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I choose understanding over anger.",
+      "norwegian": "Jeg velger forståelse framfor sinne.",
+      "transliteration": "Jeg VEL-ger for-STÅ-el-se FRAM-for SIN-ne.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Let’s make room for trust again.",
+      "norwegian": "La oss gi plass til tillit igjen.",
+      "transliteration": "La OSS GI PLASS til TIL-lit IGJEN.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I’ll stop blaming, starting now.",
+      "norwegian": "Jeg slutter å klandre, fra nå av.",
+      "transliteration": "Jeg SLUT-ter å KLAN-dre, fra nå av.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I forgive, but I’ll move carefully.",
+      "norwegian": "Jeg tilgir, men jeg går forsiktig videre.",
+      "transliteration": "Jeg TIL-gir, men jeg GÅR FØR-sik-tig VI-de-re.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I want peace in this room.",
+      "norwegian": "Jeg vil ha fred i dette rommet.",
+      "transliteration": "Jeg vil HA fred i DET-te ROM-met.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I won’t hold your mistake hostage.",
+      "norwegian": "Jeg holder ikke feilen din som gissel.",
+      "transliteration": "Jeg HOL-der ikke FEI-len din som GIS-sel.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I’m ready to try again together.",
+      "norwegian": "Jeg er klar til å prøve igjen sammen.",
+      "transliteration": "Jeg ER KLAR til å PRØ-ve IGJEN SAM-men.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I’m listening, give me a minute.",
+      "norwegian": "Jeg lytter, gi meg et minutt.",
+      "transliteration": "Jeg LYTTER, gi meg et MINutt.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Thanks, I’ll take it stepwise.",
+      "norwegian": "Takk, jeg tar det litt og litt.",
+      "transliteration": "TAKK, jeg tar det LITT og LITT.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I want to understand it first.",
+      "norwegian": "Jeg vil forstå det først, så vær tålmodig.",
+      "transliteration": "Jeg vil forSTÅ det FØRST, så VÆR tålmoDIG.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Please wait while I finish this.",
+      "norwegian": "Vær så snill, vent mens jeg blir ferdig.",
+      "transliteration": "VÆR så SNILL, vent mens JEG blir FERdig.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I’m working through the details slowly.",
+      "norwegian": "Jeg jobber meg gjennom detaljene rolig.",
+      "transliteration": "Jeg JOBber meg gjenOM deTALjene roLIG.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Let me check the schedule carefully.",
+      "norwegian": "La meg sjekke timeplanen nøye.",
+      "transliteration": "La meg SJEKke TIMEplaNen NØye.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "We’ll get there, just later.",
+      "norwegian": "Vi kommer dit, bare litt senere.",
+      "transliteration": "Vi KOMmer dit, BARe litt SEnere.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "My bad, I didn’t mean that",
+      "norwegian": "Min feil, jeg mente det ikke sånn",
+      "transliteration": "min FEIL, jeg MENTE det ikke SÅNN",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Come on, don’t act like that",
+      "norwegian": "Kom igjen, ikke oppfør deg sånn",
+      "transliteration": "kom GJEN, ikke oppfør deg SÅNN",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "I’m serious, for real this time",
+      "norwegian": "Jeg mener det, for real denne gangen",
+      "transliteration": "jeg MEINER det, for REAL denne GANGEN",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Stop lying, I know the truth",
+      "norwegian": "Slutt å lyge, jeg vet sannheten",
+      "transliteration": "slutt å LYGE, jeg VET SANNHETEN",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Relax, it’s not that deep",
+      "norwegian": "Slapp av, det er ikke så dypt",
+      "transliteration": "slapp AV, det er ikke så DYPT",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "That rumor is trash, don’t spread it",
+      "norwegian": "Den ryktet er tull, ikke spre det",
+      "transliteration": "den RYKTE er TULL, ikke SPRE det",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "No way, that’s actually wild",
+      "norwegian": "Jøss, det der er helt vilt",
+      "transliteration": "JØSS, det DER er HELT VILT",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "How do I start a warm-up?",
+      "norwegian": "Hvordan starter jeg en oppvarming?",
+      "transliteration": "HowDAN STERTER YEG en oppvarming?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "What should I do for post-workout soreness?",
+      "norwegian": "Hva kan jeg gjøre for å lindre treningsverk?",
+      "transliteration": "HVA kan YEG DOE for A lindre TREningsverk?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "My back feels tight, any cues?",
+      "norwegian": "Ryggen min kjennes stram, har du noen tips?",
+      "transliteration": "RYGgen mi kjennes STRAM, har du noen TIPS?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Is this too heavy for me?",
+      "norwegian": "Er dette for tungt for meg?",
+      "transliteration": "ER DETTE FOR TUNGt for meg?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Can we swap exercises today?",
+      "norwegian": "Kan vi bytte øvelse i dag?",
+      "transliteration": "kan vi BYTte OVelse i dag?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "Should I use straps or grip tape?",
+      "norwegian": "Bør jeg bruke reimer eller grepstape?",
+      "transliteration": "BOR YEG BRUKE REiMER eller GREPs tape?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T18:47:05.610173"
+    },
+    {
+      "english": "How do I fix bouncing on squats?",
+      "norwegian": "Hvordan stopper jeg sprett i knebøy?",
+      "transliteration": "HVORdan STOPper YEG sprett i KNEbøy?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T18:47:05.610173"
     }
   ],
-  "last_updated": "2026-12-23T19:01:47.980190"
+  "last_updated": "2026-12-24T18:47:05.610173"
 }

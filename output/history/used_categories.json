@@ -1539,7 +1539,39 @@
     {
       "category": "Kindness",
       "date": "2026-12-23"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-24"
     }
   ],
-  "last_updated": "2026-12-23T19:01:48.010407"
+  "last_updated": "2026-12-24T18:47:05.636090"
 }
