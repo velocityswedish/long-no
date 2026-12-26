@@ -36423,7 +36423,399 @@
       "transliteration": "JEG VELger MOT framfor å bli LIKT.",
       "category": "Strength",
       "generated_at": "2026-12-25T18:45:37.336408"
+    },
+    {
+      "english": "Pause, then choose your next move.",
+      "norwegian": "Stopp opp, og velg neste steg.",
+      "transliteration": "STopp OPp, og VELG NESte STEG.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Turn blame into learning, today.",
+      "norwegian": "Gjør skyld om til læring, i dag.",
+      "transliteration": "Gjør SKYLd OM til LÆRing, i DAG.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Clean one habit loop, not all.",
+      "norwegian": "Reparer én vane-løkke, ikke alt.",
+      "transliteration": "RePAAR én VAne-LØKke, IKKE ALt.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Do the boring thing first, gently.",
+      "norwegian": "Gjør den kjedelige tingen først, rolig.",
+      "transliteration": "Gjør den KJEDElige TINGen FØRST, ROlig.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Notice what makes you slump.",
+      "norwegian": "Legg merke til hva som får deg til å dale.",
+      "transliteration": "LEGG merke TIL hva SOM får DEG til å DAle.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Ask, what would make this easier?",
+      "norwegian": "Spør deg selv, hva som kan gjøre dette lettere.",
+      "transliteration": "SPØR deg SELV, hva som kan GJØre DETte LETtere.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Say no with kindness, once.",
+      "norwegian": "Si nei med vennlighet, én gang.",
+      "transliteration": "SI NEi med VENNligheT, EN gang.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’m calling to confirm the purpose.",
+      "norwegian": "Jeg ringer for å bekrefte formålet.",
+      "transliteration": "JeG RInger FOR å BEKrefte FOrmålEt.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’m reaching out, to explain why.",
+      "norwegian": "Jeg tar kontakt, for å forklare hvorfor.",
+      "transliteration": "JeG TAR konTAKT, for å FOrklare VORfor.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Can we align on the goal?",
+      "norwegian": "Kan vi bli enige om målet?",
+      "transliteration": "KAN vi bli ENIge om MÅlet.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’m emailing to share the intention.",
+      "norwegian": "Jeg e-poster for å dele intensjonen.",
+      "transliteration": "JeG E-POSTer for å DEle inTENsjonen.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I want to clarify the plan’s purpose.",
+      "norwegian": "Jeg vil avklare formålet med planen.",
+      "transliteration": "JeG VIL avKLARE FOrmålet MEd PLAnen.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’m writing to state what we need.",
+      "norwegian": "Jeg skriver for å si hva vi trenger.",
+      "transliteration": "JeG SKRIver for å SI hva vi TREnger.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’m calling because this is urgent.",
+      "norwegian": "Jeg ringer, fordi dette haster.",
+      "transliteration": "JeG RInger, forDI DETte HAster.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I agree, and we can test it.",
+      "norwegian": "Jeg er enig, og vi kan teste det.",
+      "transliteration": "Jeg er ENIG, og vi kan TES-te det.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’m on board, but with guardrails.",
+      "norwegian": "Jeg er med på det, men med tydelige rammer.",
+      "transliteration": "Jeg er MED på det, men med TY-de-Li-ge RAM-mer.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I agree, that’s exactly what we need.",
+      "norwegian": "Det stemmer, det er akkurat det vi trenger.",
+      "transliteration": "Det STEM-mer, det er AK-ku-rat det vi TREN-ger.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "You’re right, and I’ll follow your lead.",
+      "norwegian": "Du har rett, og jeg følger gjerne etter deg.",
+      "transliteration": "Du HAR RETT, og JEG FØL-ger gjerne ET-ter deg.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I don’t think that’s the whole story.",
+      "norwegian": "Jeg tror ikke det er hele historien.",
+      "transliteration": "Jeg TROR ikke det er HEL-e HI-sto-ri-en.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "That’s partly right, yet I’m cautious.",
+      "norwegian": "Det er delvis riktig, men jeg er forsiktig.",
+      "transliteration": "Det er DEL-vis rik-tig, men JEG er FOR-sik-tig.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I agree, and it’s measurable too.",
+      "norwegian": "Jeg er enig, og det kan måles også.",
+      "transliteration": "Jeg er ENIG, og det kan MÅ-les også.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’m cooking, you relax on the sofa.",
+      "norwegian": "Jeg lager mat, du kan slappe av i sofaen.",
+      "transliteration": "JeG LAger mat, du kan SLAPpe av i SOFaen.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Let’s tidy together, music on.",
+      "norwegian": "La oss rydde sammen, musikk på.",
+      "transliteration": "La OSS RYdde SAMmen, MUsikk PÅ.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Did the kids sleep okay last night?",
+      "norwegian": "Sov barna godt i natt?",
+      "transliteration": "SOv BARna GODt i NATT?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’ll make tea, you can just breathe.",
+      "norwegian": "Jeg lager te, så kan du bare puste.",
+      "transliteration": "JEg LAger TE, så kan du BAre PUSTe.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Thanks for noticing the small things.",
+      "norwegian": "Takk for at du legger merke til de små tingene.",
+      "transliteration": "TAkk for at du LEGger MENke til de SMÅ TINGene.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Your hugs fix everything, seriously.",
+      "norwegian": "Klemmen din fikser alt, seriøst.",
+      "transliteration": "KLEMmen DI FIKser ALT, SERiøst.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "We can unpack later, no rush.",
+      "norwegian": "Vi kan pakke ut senere, ingen hast.",
+      "transliteration": "VI kan PAKke UT SEnere, INgen HAST.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Call 113, I need urgent help.",
+      "norwegian": "Ring 113, jeg trenger akutt hjelp.",
+      "transliteration": "RING 113, jeg trenger AKUTT hjelp.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Tell me where it hurts most.",
+      "norwegian": "Fortell meg hvor det gjør mest vondt.",
+      "transliteration": "FOrtell meg HVO r det GJØ r mest VONdt.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Are you alone right now?",
+      "norwegian": "Er du alene akkurat nå?",
+      "transliteration": "Er du ALENE akkurat NÅ?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I’ll stay here with you, okay?",
+      "norwegian": "Jeg blir her med deg, greit?",
+      "transliteration": "JEG blir HER med deg, GREIT?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Don’t stand up, sit or lie down.",
+      "norwegian": "Ikke reis deg, sitt eller legg deg ned.",
+      "transliteration": "IKKE reis deg, SITT eller LEGG deg NED.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Try to breathe through your nose.",
+      "norwegian": "Prøv å puste gjennom nesen.",
+      "transliteration": "PRØV å PUSTE gjenOM NEsen.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Loosen your belt, just a bit.",
+      "norwegian": "Løsne beltet ditt litt.",
+      "transliteration": "LØSNE BELtet ditt LITT.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Can I have it gluten free?",
+      "norwegian": "Kan jeg få det glutenfritt?",
+      "transliteration": "Kan JEg få deT GJELtneFritt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Is tap water free here?",
+      "norwegian": "Er springvann gratis her?",
+      "transliteration": "Er SPRINGvann graTIS HER?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Do you have veggie-friendly sides?",
+      "norwegian": "Har dere grønnsaksretter ved siden av?",
+      "transliteration": "Har deR GRØNnsaksRETter VEID siDEN AV?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "What’s the chef’s special today?",
+      "norwegian": "Hva er dagens chefspeciale?",
+      "transliteration": "Hva ER dAgenS shefspiESiale?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Can I add an extra salad?",
+      "norwegian": "Kan jeg få en ekstra salat?",
+      "transliteration": "Kan JEg få en EKstra saLAT?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Do you offer lactose-free milk?",
+      "norwegian": "Har dere laktosefri melk?",
+      "transliteration": "Har deR lakTOsefri MELK?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Can I get two forks, please?",
+      "norwegian": "Kan jeg få to gafler, takk?",
+      "transliteration": "Kan JEg få TO GAFler, takk?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I need antibiotics, possibly?",
+      "norwegian": "Jeg trenger antibiotika, kanskje?",
+      "transliteration": "Jeeg NEEH-der AN-ti-bi-o-ti-ka, KANS-she?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "How long until it starts working?",
+      "norwegian": "Hvor lenge før den begynner å virke?",
+      "transliteration": "VOR LENGE før den BEG-yNN-er å VIR-ke?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "What if I miss a dose?",
+      "norwegian": "Hva gjør jeg om jeg glemmer en dose?",
+      "transliteration": "VÅ GJØR jeeg OM jeeg glem-mer en DO-se?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Can I take it with food?",
+      "norwegian": "Kan jeg ta den sammen med mat?",
+      "transliteration": "KAN jeeg ta den SAM-men med MAT?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Does it affect driving or machines?",
+      "norwegian": "Kan dette påvirke kjøring eller maskiner?",
+      "transliteration": "KAN DET-te på-VIR-ke KJO-rig el-ler MAS-ki-ner?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I have questions about my prescription.",
+      "norwegian": "Jeg har spørsmål om resepten min.",
+      "transliteration": "Jeeg HAR SPØRsmål om re-SEPT-en min.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Can you explain the dosage instructions?",
+      "norwegian": "Kan du forklare doseringen i resepten?",
+      "transliteration": "KAN du FOK-lare DO-se-rin-gen i re-SEPT-en?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "I need an early breakfast today",
+      "norwegian": "Jeg trenger frokost tidlig i dag.",
+      "transliteration": "Jeg trenger FROKOST TI DLIG i dag.",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Is there a safe in my room?",
+      "norwegian": "Finnes det et safe på rommet?",
+      "transliteration": "FINnes det et SAFE på ROMmet?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "What are the house rules for noise?",
+      "norwegian": "Hva er reglene for støy i huset?",
+      "transliteration": "Hva er REGlene for STØY i huSET?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Do you have rooms with a view?",
+      "norwegian": "Har dere rom med utsikt?",
+      "transliteration": "Har de RE rom med UT sikt?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Is there a quiet area to work?",
+      "norwegian": "Finnes det et rolig sted å jobbe?",
+      "transliteration": "Finnes det et ROlig sted å JOBbe?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "How do I request an extra bed?",
+      "norwegian": "Hvordan kan jeg bestille en ekstra seng?",
+      "transliteration": "Hvordan kan jeg bestil le en EX tra seng?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T17:42:52.704381"
+    },
+    {
+      "english": "Can I pay cash instead of card?",
+      "norwegian": "Kan jeg betale kontant i stedet?",
+      "transliteration": "Kan jeg BEtale KONtant i steDET?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T17:42:52.704381"
     }
   ],
-  "last_updated": "2026-12-25T18:45:37.336408"
+  "last_updated": "2026-12-26T17:42:52.704381"
 }

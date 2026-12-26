@@ -1603,7 +1603,39 @@
     {
       "category": "Strength",
       "date": "2026-12-25"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-26"
     }
   ],
-  "last_updated": "2026-12-25T18:45:37.366065"
+  "last_updated": "2026-12-26T17:42:52.729132"
 }
