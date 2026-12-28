@@ -37207,7 +37207,399 @@
       "transliteration": "JEG SLUTter å KJEMpe MOT TANkene, de GÅR Øver.",
       "category": "Inner Peace",
       "generated_at": "2026-12-27T18:06:22.747362"
+    },
+    {
+      "english": "How do I get to the station?",
+      "norwegian": "Hvordan kommer jeg meg til stasjonen?",
+      "transliteration": "HOARdan KOMMER JEI MEG TIL STASJONEN?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Is there a pharmacy nearby, please?",
+      "norwegian": "Er det et apotek i nærheten, vær så snill?",
+      "transliteration": "ER DET ET APO-tek I NÆR-heten VÆR SÅ SNILL?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Which way is the bus stop?",
+      "norwegian": "Hvilken vei er det til holdeplassen?",
+      "transliteration": "HVIL-KEN VEI ER DET TIL HOLDE-PLASSEN?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Can you tell me where to turn?",
+      "norwegian": "Kan du si hvor jeg skal svinge?",
+      "transliteration": "KAN DU SI HVO-R JEI SKAL SVINGE?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Do I stay on this road?",
+      "norwegian": "Skal jeg fortsette rett frem på denne veien?",
+      "transliteration": "SKAL JEI FORTSETTE RETT FREM PÅ DENNE VEIEN?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "What landmark is closest to here?",
+      "norwegian": "Hvilket landemerke er nærmest her?",
+      "transliteration": "HVILKET LANDE-mer-ke ER NÆR-MEST HER?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "How far is it on foot?",
+      "norwegian": "Hvor langt er det å gå herfra?",
+      "transliteration": "HVOAR LANGT ER DET Å GÅ HER-FRA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I’ll sketch fast, no judging.",
+      "norwegian": "Jeg skisserer raskt, uten å dømme.",
+      "transliteration": "JeG SKISSerer RASKT, Uten å Dømme.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I’ll do it badly first on purpose.",
+      "norwegian": "Jeg gjør det dårlig først, med vilje.",
+      "transliteration": "JeG GJør deT DÅRliG først, MED vilje.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I’ll switch perspectives, zoom out, then in.",
+      "norwegian": "Jeg bytter perspektiv, zoomer ut, og inn igjen.",
+      "transliteration": "JeG BYtter PERspektiv, ZOOmer ut, og INN iGEN.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Let me draft, then cut aggressively.",
+      "norwegian": "Jeg skriver et utkast, så kutter jeg hardt.",
+      "transliteration": "JeG SkrivER et UTKAST, SÅ KUTTER JeG HARt.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I’ll steal a rhythm from a song.",
+      "norwegian": "Jeg låner en rytme fra en sang.",
+      "transliteration": "JeG LÅNER en RYTme fra en SANG.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I’ll ask one strange what-if today.",
+      "norwegian": "Jeg spør om ett merkelig hva om i dag.",
+      "transliteration": "JeG SPØr om ett MERkeLig HVA om i DAG.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I’ll make it interactive, not just pretty.",
+      "norwegian": "Jeg gjør det interaktivt, ikke bare pent.",
+      "transliteration": "JeG GJør deT inTERAKtivt, IKke bare PENT.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I start with what I have.",
+      "norwegian": "Jeg starter med det jeg har.",
+      "transliteration": "JeG STArter MED det jeG har.",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I do the next tiny task.",
+      "norwegian": "Jeg gjør neste lille oppgave.",
+      "transliteration": "jeG JØR NESte LILle OPpgaVE.",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I make it doable, right now.",
+      "norwegian": "Jeg gjør det gjennomførbart, akkurat nå.",
+      "transliteration": "jeG MØR det gjenONførBARt, akKURat nå.",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Let’s earn momentum today.",
+      "norwegian": "La oss skape fart i dag.",
+      "transliteration": "la oss SKApe fart i DAG.",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I’ll begin before I explain.",
+      "norwegian": "Jeg begynner før jeg forklarer.",
+      "transliteration": "jeG beGYNNer før jeG forKLArer.",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I focus on effort, not outcome.",
+      "norwegian": "Jeg fokuserer på innsats, ikke resultat.",
+      "transliteration": "jeG FOkuSErer på INnsaTS, ikke reZULtat.",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I break the spell of thinking.",
+      "norwegian": "Jeg bryter tankespillet.",
+      "transliteration": "jeG BRYter TANkeSPIllet.",
+      "category": "Motivation",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Do people visit graves on weekends?",
+      "norwegian": "Går folk på gravene i helgene?",
+      "transliteration": "GÅR folk PÅ GRAvene i HELgene?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "When do you light your Christmas tree?",
+      "norwegian": "Når tenner dere juletreet?",
+      "transliteration": "NÅR TENner dere JUleTREet?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Is there a tradition for school graduations?",
+      "norwegian": "Finnes det en tradisjon for skoleavslutning?",
+      "transliteration": "FINS det en TRADisjon for SKOLEAVSLUTNing?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Do you have a yearly harvest celebration?",
+      "norwegian": "Har dere en årlig høsttakkefest?",
+      "transliteration": "HAR de RE en ÅRLIG høstTAKkefest?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "How do people mark World Day here?",
+      "norwegian": "Hvordan markerer dere Verdensdag lokalt?",
+      "transliteration": "HVOrdan MARkerer de RE VERDensdag LOkaLt?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Do families exchange bread on special days?",
+      "norwegian": "Utveksler folk brød på spesielle dager?",
+      "transliteration": "UTvekSLER folk BRØD på SPEsielle DAGer?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Do people hold craft nights in winter?",
+      "norwegian": "Har dere håndverkskvelder i vinterperioden?",
+      "transliteration": "HAR de RE HÅNDverksKVELder i VINterPERioDEN?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Who can teach me this dance?",
+      "norwegian": "Hvem kan lære meg denne dansen?",
+      "transliteration": "Hvem kan LÆRE meg DENne DANSen?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Your balloons look amazing, where did you get them?",
+      "norwegian": "Ballongene dine ser fantastiske ut, hvor fikk du dem fra?",
+      "transliteration": "BALLongene di SER fanTAStiske ut, HVor fikk du DEM fra?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I’m bringing dessert, do you need anything?",
+      "norwegian": "Jeg tar med dessert, trenger du noe mer?",
+      "transliteration": "JEG tar MED desSERT, TRENger du NOE mer?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Let’s sing together when the music hits.",
+      "norwegian": "La oss synge sammen når musikken starter.",
+      "transliteration": "LA oss synGE samMEN når MUsikken STARter.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Is it okay to take photos now?",
+      "norwegian": "Er det greit om jeg tar bilder nå?",
+      "transliteration": "ER det GREIT om JEG tar BILder NÅ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I love how warm the lighting feels.",
+      "norwegian": "Jeg elsker hvor varmt lyset føles her.",
+      "transliteration": "JEG elSKER hvor VARMt LYset føLES her.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Where do you hang the coats and bags?",
+      "norwegian": "Hvor henger dere jakker og vesker?",
+      "transliteration": "HVor HENGer deRE JAKker og VESker?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "What pastries are still warm?",
+      "norwegian": "Hvilke bakverk er fortsatt varme?",
+      "transliteration": "Hvilke BAKVERK er FORStatt VARme?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Do you have a vegan pastry today?",
+      "norwegian": "Har dere et vegansk bakverk i dag?",
+      "transliteration": "HAR dere et V Egan SK bak V erk i DAG?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Can I get a small cappuccino?",
+      "norwegian": "Kan jeg få en liten cappuccino?",
+      "transliteration": "Kan jeg FÅ en LIten CAPPUCciNO?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "What’s your specialty coffee today?",
+      "norwegian": "Hva er dagens spesialkaffe?",
+      "transliteration": "Hva ER da gens SPESial KAFfe?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Can I buy a loaf of sourdough?",
+      "norwegian": "Kan jeg kjøpe et brød med surdeig?",
+      "transliteration": "Kan jeg KJØpe et BRØd med SURdeig?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Is there a breakfast set right now?",
+      "norwegian": "Er det et frokosttilbud akkurat nå?",
+      "transliteration": "ER det et FROKOSTtilBUd AKKurat nå?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Could I have a tea with honey?",
+      "norwegian": "Kan jeg få te med honning?",
+      "transliteration": "Kan jeg FÅ TE med HONning?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Unclench your jaw, now.",
+      "norwegian": "Slapp av i kjeven nå.",
+      "transliteration": "Slapp aV i kjEVen nå.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Feel your tongue resting comfortably.",
+      "norwegian": "Kjenn at tungen hviler rolig i munnen.",
+      "transliteration": "Kjenn at TUngen Vhiler rolig i munnen.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Let your thoughts pass like clouds.",
+      "norwegian": "La tankene gå forbi som skyer.",
+      "transliteration": "La TANkene gå forBI som skyer.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Notice your next blink, quietly.",
+      "norwegian": "Legg merke til neste blink, stille.",
+      "transliteration": "Legg MERke til NESte blink, STIlle.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Soften your face, just a bit.",
+      "norwegian": "Myk opp ansiktet, bare litt.",
+      "transliteration": "MYk opp ANSikTet, bare LITT.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Relax your shoulders, drop them an inch.",
+      "norwegian": "La skuldrene synke en liten centimeter.",
+      "transliteration": "La SKUldrene synKE en LIten SENtimeTER.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Hear one sound, then widen.",
+      "norwegian": "Hør én lyd, og utvid oppmerksomheten.",
+      "transliteration": "HØr EN lyd, og utVID oppMERksoMheten.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Slow down, your body will follow",
+      "norwegian": "Senke farten, så følger kroppen med",
+      "transliteration": "SENke faRten, så FØlger KROppen MED",
+      "category": "Balance",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Check in, what feels steady now?",
+      "norwegian": "Sjekk inn, hva føles stabilt nå?",
+      "transliteration": "SJEkk inn, hva FØles stA bilt NÅ",
+      "category": "Balance",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Keep work and water nearby today",
+      "norwegian": "Ha både arbeid og vann innen rekkevidde",
+      "transliteration": "ha BÅde ARbeid og VANN INnEN REkkeVIDde",
+      "category": "Balance",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Breathe first, then choose a task",
+      "norwegian": "Pust først, så velger du en oppgave",
+      "transliteration": "PUST først, så VELger du EN oppGAve",
+      "category": "Balance",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Let your mind unclench for a sec",
+      "norwegian": "Gi tankene pause, slapp av et øyeblikk",
+      "transliteration": "GI TANkene PAUse, slapp AV et ØYEblikk",
+      "category": "Balance",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Do one thing, then reset gently",
+      "norwegian": "Gjør én ting, og nullstill rolig",
+      "transliteration": "GJØR EN ting, og NULLstill ROlig",
+      "category": "Balance",
+      "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "Balance intensity with small breaks",
+      "norwegian": "Ha korte pauser for å balansere intensiteten",
+      "transliteration": "ha KORte PAuser for å BALanSERE inTENsi teTEN",
+      "category": "Balance",
+      "generated_at": "2026-12-28T22:31:21.109419"
     }
   ],
-  "last_updated": "2026-12-27T18:06:22.747362"
+  "last_updated": "2026-12-28T22:31:21.109419"
 }
