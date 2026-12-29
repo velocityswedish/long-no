@@ -37599,7 +37599,399 @@
       "transliteration": "ha KORte PAuser for å BALanSERE inTENsi teTEN",
       "category": "Balance",
       "generated_at": "2026-12-28T22:31:21.109419"
+    },
+    {
+      "english": "I can handle this moment",
+      "norwegian": "Jeg klarer dette øyeblikket,",
+      "transliteration": "Jei KLAR-er DET-te Øi-eblikket",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I don’t need to be perfect",
+      "norwegian": "Jeg trenger ikke være perfekt,",
+      "transliteration": "Jei TREN-ger ik-ke VÆ-re PER-fekt",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I stay steady when plans change",
+      "norwegian": "Jeg holder meg rolig når planene endrer seg,",
+      "transliteration": "Jei HOL-der meg RO-lig når PLA-ne-ne EN-drer seg",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I choose courage over comfort",
+      "norwegian": "Jeg velger mot framfor komfort,",
+      "transliteration": "Jei VEL-ger MOT fram-for KOM-fort",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I ask questions without hiding",
+      "norwegian": "Jeg spør uten å gjemme meg,",
+      "transliteration": "Jei SPØR UT-en a JEM-me meg",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I believe I can learn fast",
+      "norwegian": "Jeg tror jeg kan lære fort,",
+      "transliteration": "Jei TRUR jei kan LÆ-re FORT",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I trust my instincts in real time",
+      "norwegian": "Jeg stoler på intuisjonen i øyeblikket,",
+      "transliteration": "Jei STOL-er pa in-tu-i-Sjo-nen i Øi-eblikket",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I do it anyway, step by step.",
+      "norwegian": "Jeg gjør det uansett, steg for steg.",
+      "transliteration": "Jei GJOR DET uansett, STEG FOR STEG.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "When I fail, I reset immediately.",
+      "norwegian": "Når jeg feiler, nullstiller jeg med en gang.",
+      "transliteration": "NÅR JEI FEILER, nullSTILler JEI MED en GANG.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I keep my rhythm, even imperfect.",
+      "norwegian": "Jeg beholder rytmen, selv om den er litt ujevn.",
+      "transliteration": "JEI beHOLDer RYTmen, SELV om den er LITT uJEvn.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I learn the hard parts on purpose.",
+      "norwegian": "Jeg lærer meg de vanskelige delene med vilje.",
+      "transliteration": "JEI LÆRer meg de VANskelige DELene med VILje.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Small action now beats big plans later.",
+      "norwegian": "Liten handling nå slår store planer senere.",
+      "transliteration": "LITEN HANDling NÅ SLÅR store PLAner seNERE.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I stay, even if it feels slow.",
+      "norwegian": "Jeg blir, selv om det føles sakte.",
+      "transliteration": "JEI BLIR, SELV om det FøLES SAkte.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I take breaks, then return to it.",
+      "norwegian": "Jeg tar pauser, og så går jeg tilbake.",
+      "transliteration": "JEI TAR PAuser, og SÅ GÅR JEI tilBAke.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Do you have cash for withdrawals?",
+      "norwegian": "Kan jeg ta ut kontanter her?",
+      "transliteration": "Kan jeg ta UT KONtanTER her?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I think I spent more than planned.",
+      "norwegian": "Jeg tror jeg har brukt mer enn jeg skulle.",
+      "transliteration": "JeG TROR jeg har BRUKT mer enn je skulle",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Can I get a bank statement today?",
+      "norwegian": "Kan jeg få kontoutskrift i dag?",
+      "transliteration": "Kan jeG få KONtoUTskrift I DAG?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "What’s the daily ATM withdrawal limit?",
+      "norwegian": "Hva er grensen for minibankuttak per dag?",
+      "transliteration": "Hva ER GRENsen for MINiBANKUTtak per DAG?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Why was my card declined at the shop?",
+      "norwegian": "Hvorfor ble kortet mitt avvist i butikken?",
+      "transliteration": "VORfor BLE KORTet mitt avVIST i BUTikken?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I need to change my payment method.",
+      "norwegian": "Jeg må endre betalingsmåten min.",
+      "transliteration": "JeG MÅ ENdre beTALingsMÅten min",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "How can I find my IBAN in the app?",
+      "norwegian": "Hvordan finner jeg IBAN i nettbanken?",
+      "transliteration": "HVOrdan FINner jeG IBAN i NETTbanken?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Who sets the office hours?",
+      "norwegian": "Hvem bestemmer kontorets åpningstider?",
+      "transliteration": "Hvem BESTEMMER kontorets ÅPNINGSTIDER?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Where is the staff kitchen?",
+      "norwegian": "Hvor ligger personalets kjøkken?",
+      "transliteration": "Hvor LIGGER personAlets KJØKKEN?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Can I get a desk lamp?",
+      "norwegian": "Kan jeg få en skrivebordslampe?",
+      "transliteration": "Kan jeg FÅ en SKRIVEBORDSLAMPE?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "My login is locked, help please.",
+      "norwegian": "Innloggingen min er låst, kan du hjelpe?",
+      "transliteration": "INNLOGGINGEN min er LÅST, kan du HJELPE?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I need to reserve a workspace.",
+      "norwegian": "Jeg må reservere en arbeidsplass.",
+      "transliteration": "Jeg MÅ reSERvere en ARBEIDSPLASS.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "What time is lunch break?",
+      "norwegian": "Når starter lunsjpausen?",
+      "transliteration": "Når STARter LUNsjPAUSEN?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Do we have visitor Wi-Fi codes?",
+      "norwegian": "Har vi koder til gjeste Wi-Fi?",
+      "transliteration": "Har vi KODER til gjeste WI-FI?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I can be nervous and still go.",
+      "norwegian": "Jeg kan være nervøs og fortsatt gå.",
+      "transliteration": "Jei kan være nervøs og fortsatt gå.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I won’t wait to feel ready.",
+      "norwegian": "Jeg venter ikke til jeg føler meg klar.",
+      "transliteration": "Jei venter ikke til jei føler meg klar.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Courage first, questions later.",
+      "norwegian": "Mot først, spørsmål senere.",
+      "transliteration": "Mot først, spørsmål senere.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I’ll ask my question, then listen.",
+      "norwegian": "Jeg stiller spørsmålet mitt, og så lytter jeg.",
+      "transliteration": "Jei stiller spørsmålet mitt, og så lytter jei.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I’ll set my fear down, briefly.",
+      "norwegian": "Jeg legger frykten ned et øyeblikk.",
+      "transliteration": "Jei legger frykten ned et øyeblikk.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I’ll speak up, even if I stutter.",
+      "norwegian": "Jeg sier ifra, selv om jeg stammer.",
+      "transliteration": "Jei sier ifra, selv om jei stammer.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I can handle one hard minute.",
+      "norwegian": "Jeg tåler ett hardt minutt.",
+      "transliteration": "Jei tåler ett hardt minutt.",
+      "category": "Courage",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I hope, even if I'm unsure.",
+      "norwegian": "Jeg håper, selv om jeg er usikker.",
+      "transliteration": "jeg HÅPER, SELV om je er USIKKER",
+      "category": "Hope",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Hope feels like a soft landing.",
+      "norwegian": "Håp føles som en myk landing.",
+      "transliteration": "håp FØLES som en MYK LANDING",
+      "category": "Hope",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I make space for hope, quietly.",
+      "norwegian": "Jeg lager plass til håp, stille.",
+      "transliteration": "jeg LAger PLASS til HÅP, STILLE",
+      "category": "Hope",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Hope says, slow down, breathe.",
+      "norwegian": "Håp sier, ro ned, pust.",
+      "transliteration": "håp SIER, RO ned, PUST",
+      "category": "Hope",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I let hope hold my hands.",
+      "norwegian": "Jeg lar håp holde meg i hendene.",
+      "transliteration": "jeg LAR håp HOLDE meg i HENdene",
+      "category": "Hope",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Today, I trust a better turn.",
+      "norwegian": "I dag, jeg stoler på en bedre vending.",
+      "transliteration": "i DAG, je STOler på en BEDRE VENDING",
+      "category": "Hope",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "My hope is small, but real.",
+      "norwegian": "Håpet mitt er lite, men ekte.",
+      "transliteration": "HÅPET MITT er LITE, men EKTE",
+      "category": "Hope",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "That kindness means a lot to me.",
+      "norwegian": "Den vennligheten betyr mye for meg.",
+      "transliteration": "DEN VENNLIGH-e-ten BETYR mye for MEG.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "You helped me feel safe, really.",
+      "norwegian": "Du fikk meg til å føle meg trygg, virkelig.",
+      "transliteration": "DU FIKK meg til å FELE MEG trygg, VIR-kelig.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Can we slow down and reset?",
+      "norwegian": "Kan vi roe oss ned og starte på nytt?",
+      "transliteration": "KAN vi ROE oss ned og STAR-te på NYTT?",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "You made space for my thoughts.",
+      "norwegian": "Du ga rom for tankene mine.",
+      "transliteration": "DU GA ROM for TAN-ke-ne mi-ne.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "It helped to hear you explain calmly.",
+      "norwegian": "Det hjalp å høre deg forklare rolig.",
+      "transliteration": "DET HJALP å HØRE deg FOR-klare ro-LIG.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Thank you for being respectful.",
+      "norwegian": "Takk for at du er respektfull.",
+      "transliteration": "TAKK for at du er re-SPEKT-full.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I’m relieved you chose patience.",
+      "norwegian": "Jeg er lettet over at du valgte tålmodighet.",
+      "transliteration": "JEG er LET-tet OV-er at du VALG-te tål-moDIG-het.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Are you available to speak now?",
+      "norwegian": "Er du tilgjengelig for å snakke nå?",
+      "transliteration": "Er du tilgjengelig for å SNAKKE nå?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Can you call me when you land?",
+      "norwegian": "Kan du ringe meg når du har landet?",
+      "transliteration": "Kan du RINGE meg når du har LANDET?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I can’t reach you, is everything okay?",
+      "norwegian": "Jeg får ikke tak i deg, går alt bra?",
+      "transliteration": "Jeg FÅR ikke TAK i deg, GÅR alt BRA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I’m outside, can you come down?",
+      "norwegian": "Jeg er utenfor, kan du komme ned?",
+      "transliteration": "Jeg er UTENFOR, kan du KOMME ned?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Did you get my last message?",
+      "norwegian": "Fikk du meldingen min sist?",
+      "transliteration": "Fikk du MELDINGEN min sist?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "Let me know if you need help.",
+      "norwegian": "Gi meg beskjed hvis du trenger hjelp.",
+      "transliteration": "GI meg BESKJED hvis du TRENG ER hjelp.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T20:00:28.806188"
+    },
+    {
+      "english": "I’ll send a photo for clarity.",
+      "norwegian": "Jeg sender et bilde for å gjøre det tydelig.",
+      "transliteration": "Jeg SEN DER et BILDE for å GJØRE det TYDELIG.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-29T20:00:28.806188"
     }
   ],
-  "last_updated": "2026-12-28T22:31:21.109419"
+  "last_updated": "2026-12-29T20:00:28.806188"
 }
