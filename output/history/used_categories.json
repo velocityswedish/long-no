@@ -1795,7 +1795,39 @@
     {
       "category": "Friendship",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Strength",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T19:53:03.741605"
+  "last_updated": "2027-01-01T19:54:58.005978"
 }
